@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-11-30 09:46
+> 共 8 个主题 | 最后更新: 2026-12-01 17:14
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1461 | 730 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 409 | 196 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 403 | 184 | Vision Transformer / Video Transformer 的可解释性 |
-| 动作识别可解释性 | 309 | 164 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 206 | 90 | 注意力机制分析与梯度归因方法 |
+| 时序解释 | 1478 | 743 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 413 | 199 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 407 | 188 | Vision Transformer / Video Transformer 的可解释性 |
+| 动作识别可解释性 | 311 | 166 | 视频动作识别 / 分类任务的可解释性研究 |
+| 注意力与归因 | 207 | 91 | 注意力机制分析与梯度归因方法 |
 | 鲁棒性与对抗 | 134 | 49 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 130 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 113 | 48 | 视频/空间显著性检测与可视化 |
-| 未分类 | 118 | - | - |
+| 未分类 | 119 | - | - |
 
 ---
 
@@ -40,7 +40,7 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1461 篇，仅显示前 15 篇*
+*... 共 1478 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Revisiting Video Saliency Prediction in the Deep Learning Er](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | 2021 | 5.3 |
 | 🔥 | [Spatiotemporal distilled dense-connectivity network for vide](https://www.semanticscholar.org/paper/04d27bbbc875bd8fe52521112841d47b21950e7c) | 2019 | 5.3 |
 
-*... 共 409 篇，仅显示前 15 篇*
+*... 共 413 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [Fine tuning 3D Convolutional Networks for enhanced Action Re](https://www.semanticscholar.org/paper/5117082498715afed2125ea29c0db60380ff027c) | 2025 | 5.4 |
 | 🔥 | [A Hybrid 3D CNNs Transformer Architecture for Video-Based Hu](https://www.semanticscholar.org/paper/e6b804076db44eb636ebe9d8ec47bcd3aa31a067) | 2025 | 5.4 |
 
-*... 共 403 篇，仅显示前 15 篇*
+*... 共 407 篇，仅显示前 15 篇*
 
 ---
 
@@ -111,14 +111,14 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Is Space-Time Attention All You Need for Video Understanding](https://arxiv.org/abs/2102.05095) | 2021 | 5.6 |
 | 🔥 | [Video-HolmesV2: Can MLLMs Reason with Spatio-Temporal Audio-](http://arxiv.org/abs/2609.17248v1) | 2026 | 5.5 |
+| 🔥 | [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D](http://arxiv.org/abs/2611.41695v1) | 2026 | 5.5 |
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
 | 🔥 | [Deep Neural Networks in Video Human Action Recognition: A Re](http://arxiv.org/abs/2305.15692v1) | 2023 | 5.5 |
 | 🔥 | [Large-scale Robustness Analysis of Video Action Recognition ](http://arxiv.org/abs/2207.01398v2) | 2022 | 5.5 |
 | 🔥 | [Dissected 3D CNNs: Temporal Skip Connections for Efficient O](http://arxiv.org/abs/2009.14639v2) | 2020 | 5.5 |
 | 🔥 | [TEA: Temporal Excitation and Aggregation for Action Recognit](http://arxiv.org/abs/2004.01398v1) | 2020 | 5.5 |
-| 🔥 | [PREP: Predictive Polymorphic Memory for Long-form Egocentric](http://arxiv.org/abs/2611.37686v1) | 2026 | 5.4 |
 
-*... 共 309 篇，仅显示前 15 篇*
+*... 共 311 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 | 🔥 | [Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision](http://arxiv.org/abs/2607.15890v1) | 2026 | 5.0 |
 
-*... 共 206 篇，仅显示前 15 篇*
+*... 共 207 篇，仅显示前 15 篇*
 
 ---
 
