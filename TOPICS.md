@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-01 17:14
+> 共 8 个主题 | 最后更新: 2026-12-02 22:36
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1478 | 743 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 413 | 199 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 407 | 188 | Vision Transformer / Video Transformer 的可解释性 |
+| 时序解释 | 1493 | 753 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 416 | 201 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 409 | 189 | Vision Transformer / Video Transformer 的可解释性 |
 | 动作识别可解释性 | 311 | 166 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 207 | 91 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 134 | 49 | 视频模型的鲁棒性与对抗攻击/防御 |
-| 3D CNN 解释 | 130 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
+| 注意力与归因 | 208 | 92 | 注意力机制分析与梯度归因方法 |
+| 鲁棒性与对抗 | 137 | 52 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 3D CNN 解释 | 131 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 113 | 48 | 视频/空间显著性检测与可视化 |
-| 未分类 | 119 | - | - |
+| 未分类 | 122 | - | - |
 
 ---
 
@@ -40,7 +40,7 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1478 篇，仅显示前 15 篇*
+*... 共 1493 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Revisiting Video Saliency Prediction in the Deep Learning Er](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | 2021 | 5.3 |
 | 🔥 | [Spatiotemporal distilled dense-connectivity network for vide](https://www.semanticscholar.org/paper/04d27bbbc875bd8fe52521112841d47b21950e7c) | 2019 | 5.3 |
 
-*... 共 413 篇，仅显示前 15 篇*
+*... 共 416 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [Fine tuning 3D Convolutional Networks for enhanced Action Re](https://www.semanticscholar.org/paper/5117082498715afed2125ea29c0db60380ff027c) | 2025 | 5.4 |
 | 🔥 | [A Hybrid 3D CNNs Transformer Architecture for Video-Based Hu](https://www.semanticscholar.org/paper/e6b804076db44eb636ebe9d8ec47bcd3aa31a067) | 2025 | 5.4 |
 
-*... 共 407 篇，仅显示前 15 篇*
+*... 共 409 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 | 🔥 | [Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision](http://arxiv.org/abs/2607.15890v1) | 2026 | 5.0 |
 
-*... 共 207 篇，仅显示前 15 篇*
+*... 共 208 篇，仅显示前 15 篇*
 
 ---
 
@@ -157,6 +157,7 @@
 | 🔥 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | 2026 | 5.5 |
 | 🔥 | [QuantWM: Temporally Consistent 2-Bit KV Cache Quantization f](http://arxiv.org/abs/2609.26425v1) | 2026 | 5.5 |
 | 🔥 | [Large-scale Robustness Analysis of Video Action Recognition ](http://arxiv.org/abs/2207.01398v2) | 2022 | 5.5 |
+| 🔥 | [Image Robustness Does Not Imply Video Robustness: The Limits](http://arxiv.org/abs/2612.02350v1) | 2026 | 5.4 |
 | 🔥 | [Audio-Visual Flamingo: Open Audio-Visual Intelligence for Lo](http://arxiv.org/abs/2607.16107v1) | 2026 | 5.2 |
 | 🔥 | [EgoPlay: Event-Triggered Video Editing for Egocentric Stream](http://arxiv.org/abs/2607.24560v1) | 2026 | 5.2 |
 | 🔥 | [GBU-Palm: A Multimodal Video Dataset and Benchmark for Palm ](http://arxiv.org/abs/2608.14389v1) | 2026 | 5.2 |
@@ -168,9 +169,8 @@
 | 🔥 | [Can We Defend Against AI-Generated Video Attacks on Real-Wor](http://arxiv.org/abs/2608.14391v1) | 2026 | 4.9 |
 | 🔥 | [On the Robustness of Temporal Vision-Language Models for Sur](http://arxiv.org/abs/2608.14262v1) | 2026 | 4.9 |
 | 🔥 | [IntentQA: Intent Question Answering in Videos by Cognitive C](http://arxiv.org/abs/2608.23330v1) | 2026 | 4.9 |
-| 🔥 | [InstructMixup: Instruction-Guided Salient Patch Editing for ](http://arxiv.org/abs/2607.19324v1) | 2026 | 4.7 |
 
-*... 共 134 篇，仅显示前 15 篇*
+*... 共 137 篇，仅显示前 15 篇*
 
 ---
 
@@ -196,7 +196,7 @@
 | 🔥 | [A Closer Look at Spatiotemporal Convolutions for Action Reco](https://arxiv.org/abs/1711.11248) | 2017 | 5.1 |
 | 🔥 | [3D Convolutional with Attention for Action Recognition](http://arxiv.org/abs/2206.02203v1) | 2022 | 5.0 |
 
-*... 共 130 篇，仅显示前 15 篇*
+*... 共 131 篇，仅显示前 15 篇*
 
 ---
 
