@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-02 22:36
+> 共 8 个主题 | 最后更新: 2026-12-04 01:56
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1493 | 753 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 416 | 201 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 409 | 189 | Vision Transformer / Video Transformer 的可解释性 |
-| 动作识别可解释性 | 311 | 166 | 视频动作识别 / 分类任务的可解释性研究 |
+| 时序解释 | 1507 | 763 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 419 | 203 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 410 | 189 | Vision Transformer / Video Transformer 的可解释性 |
+| 动作识别可解释性 | 312 | 167 | 视频动作识别 / 分类任务的可解释性研究 |
 | 注意力与归因 | 208 | 92 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 137 | 52 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 鲁棒性与对抗 | 138 | 53 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 131 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 113 | 48 | 视频/空间显著性检测与可视化 |
-| 未分类 | 122 | - | - |
+| 未分类 | 124 | - | - |
 
 ---
 
@@ -40,7 +40,7 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1493 篇，仅显示前 15 篇*
+*... 共 1507 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Revisiting Video Saliency Prediction in the Deep Learning Er](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | 2021 | 5.3 |
 | 🔥 | [Spatiotemporal distilled dense-connectivity network for vide](https://www.semanticscholar.org/paper/04d27bbbc875bd8fe52521112841d47b21950e7c) | 2019 | 5.3 |
 
-*... 共 416 篇，仅显示前 15 篇*
+*... 共 419 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [Fine tuning 3D Convolutional Networks for enhanced Action Re](https://www.semanticscholar.org/paper/5117082498715afed2125ea29c0db60380ff027c) | 2025 | 5.4 |
 | 🔥 | [A Hybrid 3D CNNs Transformer Architecture for Video-Based Hu](https://www.semanticscholar.org/paper/e6b804076db44eb636ebe9d8ec47bcd3aa31a067) | 2025 | 5.4 |
 
-*... 共 409 篇，仅显示前 15 篇*
+*... 共 410 篇，仅显示前 15 篇*
 
 ---
 
@@ -118,7 +118,7 @@
 | 🔥 | [Dissected 3D CNNs: Temporal Skip Connections for Efficient O](http://arxiv.org/abs/2009.14639v2) | 2020 | 5.5 |
 | 🔥 | [TEA: Temporal Excitation and Aggregation for Action Recognit](http://arxiv.org/abs/2004.01398v1) | 2020 | 5.5 |
 
-*... 共 311 篇，仅显示前 15 篇*
+*... 共 312 篇，仅显示前 15 篇*
 
 ---
 
@@ -170,7 +170,7 @@
 | 🔥 | [On the Robustness of Temporal Vision-Language Models for Sur](http://arxiv.org/abs/2608.14262v1) | 2026 | 4.9 |
 | 🔥 | [IntentQA: Intent Question Answering in Videos by Cognitive C](http://arxiv.org/abs/2608.23330v1) | 2026 | 4.9 |
 
-*... 共 137 篇，仅显示前 15 篇*
+*... 共 138 篇，仅显示前 15 篇*
 
 ---
 

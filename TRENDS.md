@@ -1,6 +1,6 @@
 # 📈 论文趋势报告
 
-> 生成时间: 2026-12-02 22:36:29 | 共 1776 篇论文
+> 生成时间: 2026-12-04 01:56:16 | 共 1792 篇论文
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 季度 | 数量 |
 |------|------|
-| 2026 Q4 | 552 |
+| 2026 Q4 | 568 |
 | 2026 Q3 | 692 |
 | 2026 Q2 | 6 |
 | 2026 Q1 | 28 |
@@ -61,12 +61,12 @@
 
 | 主题 | 数量 |
 |------|------|
-| temporal_explanation | 1493 |
-| network_dissection | 416 |
-| video_transformer | 409 |
-| action_recognition_interpretability | 311 |
+| temporal_explanation | 1507 |
+| network_dissection | 419 |
+| video_transformer | 410 |
+| action_recognition_interpretability | 312 |
 | attention_attribution | 208 |
-| robustness_adversarial | 137 |
+| robustness_adversarial | 138 |
 | 3d_cnn_explanation | 131 |
 | video_saliency | 113 |
 
@@ -76,11 +76,11 @@
 
 | 方法类型 | 数量 |
 |------|------|
-| benchmark | 1203 |
-| generative | 763 |
-| attention-based | 487 |
-| visualization | 324 |
-| perturbation-based | 267 |
+| benchmark | 1214 |
+| generative | 775 |
+| attention-based | 491 |
+| visualization | 329 |
+| perturbation-based | 269 |
 | other | 138 |
 | concept-based | 117 |
 | gradient-based | 91 |
@@ -93,6 +93,6 @@
 
 | 来源 | 数量 |
 |------|------|
-| arxiv | 1451 |
+| arxiv | 1467 |
 | semantic_scholar | 320 |
 | manual | 5 |
