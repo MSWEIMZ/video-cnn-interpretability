@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-04 01:56
+> 共 8 个主题 | 最后更新: 2026-12-05 08:56
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1507 | 763 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 419 | 203 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 410 | 189 | Vision Transformer / Video Transformer 的可解释性 |
-| 动作识别可解释性 | 312 | 167 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 208 | 92 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 138 | 53 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 时序解释 | 1522 | 773 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 424 | 207 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 412 | 189 | Vision Transformer / Video Transformer 的可解释性 |
+| 动作识别可解释性 | 314 | 169 | 视频动作识别 / 分类任务的可解释性研究 |
+| 注意力与归因 | 214 | 95 | 注意力机制分析与梯度归因方法 |
+| 鲁棒性与对抗 | 140 | 55 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 131 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 113 | 48 | 视频/空间显著性检测与可视化 |
-| 未分类 | 124 | - | - |
+| 未分类 | 126 | - | - |
 
 ---
 
@@ -40,7 +40,7 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1507 篇，仅显示前 15 篇*
+*... 共 1522 篇，仅显示前 15 篇*
 
 ---
 
@@ -59,14 +59,14 @@
 | 🔥 | [X-LMC: Cross-View Spatiotemporal Collateral Circulation Scor](http://arxiv.org/abs/2608.18986v1) | 2026 | 5.5 |
 | 🔥 | [LeVJEPA: Efficient & Scalable Video Pretraining without the ](http://arxiv.org/abs/2608.27395v1) | 2026 | 5.5 |
 | 🔥 | [MARS: What Retrieval Signals Are Hidden in Multimodal Large ](http://arxiv.org/abs/2609.02565v1) | 2026 | 5.5 |
+| 🔥 | [WAX: Grounding World-Action Representation for Cross-Embodim](http://arxiv.org/abs/2612.06185v1) | 2026 | 5.5 |
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 2026 | 5.4 |
 | 🔥 | [TSPFN: A Temporal Tabular Foundation Model for Physiological](http://arxiv.org/abs/2608.31013v1) | 2026 | 5.4 |
 | 🔥 | [Beyond Spatio-Temporal Priors: A Generalizable Approach for ](http://arxiv.org/abs/2610.12421v1) | 2026 | 5.4 |
 | 🔥 | [Revisiting Video Saliency Prediction in the Deep Learning Er](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | 2021 | 5.3 |
-| 🔥 | [Spatiotemporal distilled dense-connectivity network for vide](https://www.semanticscholar.org/paper/04d27bbbc875bd8fe52521112841d47b21950e7c) | 2019 | 5.3 |
 
-*... 共 419 篇，仅显示前 15 篇*
+*... 共 424 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [Fine tuning 3D Convolutional Networks for enhanced Action Re](https://www.semanticscholar.org/paper/5117082498715afed2125ea29c0db60380ff027c) | 2025 | 5.4 |
 | 🔥 | [A Hybrid 3D CNNs Transformer Architecture for Video-Based Hu](https://www.semanticscholar.org/paper/e6b804076db44eb636ebe9d8ec47bcd3aa31a067) | 2025 | 5.4 |
 
-*... 共 410 篇，仅显示前 15 篇*
+*... 共 412 篇，仅显示前 15 篇*
 
 ---
 
@@ -118,7 +118,7 @@
 | 🔥 | [Dissected 3D CNNs: Temporal Skip Connections for Efficient O](http://arxiv.org/abs/2009.14639v2) | 2020 | 5.5 |
 | 🔥 | [TEA: Temporal Excitation and Aggregation for Action Recognit](http://arxiv.org/abs/2004.01398v1) | 2020 | 5.5 |
 
-*... 共 312 篇，仅显示前 15 篇*
+*... 共 314 篇，仅显示前 15 篇*
 
 ---
 
@@ -139,12 +139,12 @@
 | 🔥 | [Revisiting Video Saliency: A Large-scale Benchmark and a New](http://arxiv.org/abs/1801.07424v3) | 2018 | 5.3 |
 | 🔥 | [HOPE: Hand-Object Pressure Estimation from Monocular Videos](http://arxiv.org/abs/2608.06192v1) | 2026 | 5.2 |
 | 🔥 | [Generative Video Anonymization: Whole-Body Identity Suppress](http://arxiv.org/abs/2611.37582v1) | 2026 | 5.2 |
+| 🔥 | [Clay4D: A Video Dataset of Whole-Body and Hand Interactions ](http://arxiv.org/abs/2612.06274v1) | 2026 | 5.2 |
 | 🔥 | [RANP: Resource Aware Neuron Pruning at Initialization for 3D](http://arxiv.org/abs/2010.02488v3) | 2020 | 5.2 |
 | 🔥 | [IVEX-WA and IVEX-MetaStack Ensemble Models: A Transfer Learn](https://www.semanticscholar.org/paper/95b40a68c7bc69ad435a644ae21803289f429352) | 2026 | 5.0 |
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
-| 🔥 | [Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision](http://arxiv.org/abs/2607.15890v1) | 2026 | 5.0 |
 
-*... 共 208 篇，仅显示前 15 篇*
+*... 共 214 篇，仅显示前 15 篇*
 
 ---
 
@@ -170,7 +170,7 @@
 | 🔥 | [On the Robustness of Temporal Vision-Language Models for Sur](http://arxiv.org/abs/2608.14262v1) | 2026 | 4.9 |
 | 🔥 | [IntentQA: Intent Question Answering in Videos by Cognitive C](http://arxiv.org/abs/2608.23330v1) | 2026 | 4.9 |
 
-*... 共 138 篇，仅显示前 15 篇*
+*... 共 140 篇，仅显示前 15 篇*
 
 ---
 
