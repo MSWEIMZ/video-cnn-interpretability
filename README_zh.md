@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/strongly_related-926-yellow" alt="strongly_related" />
   <img src="https://img.shields.io/badge/arXiv-1485-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-322-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-05-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-06-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -31,7 +31,7 @@
 | 🔬 Semantic Scholar | 322 |
 | 🔗 CrossRef 增强 | 24 |
 | ✍️ 手工整理 | 5 |
-| ⏰ 最后更新 | 2026-12-05 08:56:56 |
+| ⏰ 最后更新 | 2026-12-06 08:42:28 |
 
 ## 🏆 高影响力论文 Top 5
 
