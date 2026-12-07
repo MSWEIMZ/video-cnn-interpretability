@@ -1,10 +1,10 @@
 # 📚 Complete Paper List — Video CNN/XAI Research Hub
 
-> Last updated: 2026-12-06 08:42:28 | 1812 papers total
+> Last updated: 2026-12-07 09:42:19 | 1832 papers total
 
 ---
 
-## 2026 (1314 papers)
+## 2026 (1334 papers)
 
 | Tag | Title | Summary | Author | Score | Query Type | Source |
 |------|------|------|------|----------|------|--------|
@@ -35,6 +35,8 @@
 | 🔥 | [WAMderer: Spatially Grounded World-Action Model for Coherent](http://arxiv.org/abs/2612.04359v1) | Imagining traversals from sparse egocentric observations and | Siyoon Jin, Dahyun Chung+ | 5.5 | core | arxiv |
 | 🔥 | [Fast and Adaptive Visual Memory for Video and World Models](http://arxiv.org/abs/2612.04174v1) | We present CodecMem, a fast (100+ fps) and adaptive codec fo | Liyuan Zhu, Chao Liu+ | 5.5 | core | arxiv |
 | 🔥 | [WAX: Grounding World-Action Representation for Cross-Embodim](http://arxiv.org/abs/2612.06185v1) | Cross-embodiment learning enables robot models to benefit fr | Zhihao Sun, Xinjiang Wang+ | 5.5 | core | arxiv |
+| 🔥 | [CodeV: Taming Video Generation via Agentic Coding](http://arxiv.org/abs/2612.07890v1) | Recent advances in video generation are shifting the paradig | Longbin Ji, Wenxue Li+ | 5.5 | core | arxiv |
+| 🔥 | [High Dynamic Range Video Quality Assessment: A Large Scale B](http://arxiv.org/abs/2612.07663v1) | Existing HDR VQA datasets suffer from limited scale and inco | Zhaoyi Tian, Zihao Zhou+ | 5.5 | core | arxiv |
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | Video-to-audio (V2A) generation extends image-to-audio gener | Zehua Chen, Junyou Wang+ | 5.4 | core | arxiv |
 | 🔥 | [LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimod](http://arxiv.org/abs/2608.24845v1) | We present LAION-BVD, a large-scale open video dataset for m | Andreas Hochlehnert, Marianna Nezhurina+ | 5.4 | core | arxiv |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | Human mistakes are inevitable when following instructions, y | Federico Spurio, Olga Zatsarynna+ | 5.4 | core | arxiv |
@@ -114,6 +116,8 @@
 | 🔥 | [AfterMath: Predicting 3D World Motion from Human and Robot A](http://arxiv.org/abs/2612.04328v1) | Anticipating how the world will respond to our actions is a  | Suyu Ye, Yash Jangir+ | 5.2 | core | arxiv |
 | 🔥 | [Not All Tokens Are Worth Seeing: The Role of Background Toke](http://arxiv.org/abs/2612.06293v1) | Many visual question answering (VQA) tasks on video depend o | Saman Motamed, Minghao Chen+ | 5.2 | core | arxiv |
 | 🔥 | [Clay4D: A Video Dataset of Whole-Body and Hand Interactions ](http://arxiv.org/abs/2612.06274v1) | Reconstructing pottery making requires tracking the potter's | Zhewen Zheng, Simon Minami+ | 5.2 | core | arxiv |
+| 🔥 | [PIVOT: A Unified Agentic Framework for Streaming Long-Video ](http://arxiv.org/abs/2612.07981v1) | Streaming long-video understanding is a realistic setting fo | Qiushi Lyu, Qianlan Yang+ | 5.2 | core | arxiv |
+| 🔥 | [VDSG: Towards Comprehensive Dense Video Caption Evaluation f](http://arxiv.org/abs/2612.07641v1) | Driven by recent advances in VLMs, dense video captions have | Runpeng Wang, Ruibin Wang+ | 5.2 | core | arxiv |
 | 🔥 | [MirrorWorld: Taming Video Diffusion Models for Mirror Reflec](http://arxiv.org/abs/2608.07463v1) | Recent advances in video diffusion models (VDMs) have enable | Youjun Zhao, Alex Warren+ | 5.1 | core | arxiv |
 | 🔥 | [TraVEL: Trajectory-Guided Video Embedding Learning for Drivi](http://arxiv.org/abs/2608.13495v1) | Efficiently retrieving relevant clips from large-scale drivi | Yi-Chung Chen, Philip Jacobson+ | 5.1 | core | arxiv |
 | 🔥 | [FusionCLIP: Multimodal Contrastive Pretraining for Fusion Pl](http://arxiv.org/abs/2611.09493v1) | Visible-light videos and multivariate diagnostic signals pro | Qiang Chen, Xiao Wang+ | 5.1 | core | arxiv |
@@ -334,6 +338,7 @@
 | 🔥 | [HeSIV: Heterogeneous System Identification from Videos](http://arxiv.org/abs/2612.06279v1) | Visual system identification fits a physical model to motion | Zhewen Zheng, Yuner Zhang+ | 4.6 | core | arxiv |
 | 🔥 | [Diffusion-Based View Synthesis Revisited](http://arxiv.org/abs/2612.06207v1) | Pretrained video diffusion models offer strong priors for no | Jian Zhang, Bangya Liu+ | 4.6 | core | arxiv |
 | 🔥 | [FastLVU: Fast Long-Video Understanding via Parametric Memory](http://arxiv.org/abs/2612.06169v1) | Long-video question answering requires locating sparse visua | Chuiyun Wu, Pengfei Chen+ | 4.6 | core | arxiv |
+| 🔥 | [BioGait: Biomechanically Informed Spatiotemporal Representat](http://arxiv.org/abs/2612.07929v1) | Automated Parkinsonian gait scoring must accommodate differe | Jinrui Fang, Mingke Tian+ | 4.6 | core | arxiv |
 | 🔥 | [Physics-Based Deep Spatiotemporal Hyperlocal Radar Nowcastin](http://arxiv.org/abs/2607.16080v1) | Precipitation nowcasting over the immediate 10-90 min period | Akshay Sunil, Muhammed Rashid+ | 4.5 | core | arxiv |
 | 🔥 | [Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diff](http://arxiv.org/abs/2607.28611v1) | Visual generation increasingly requires high-resolution imag | Chongjian Ge, Hanwen Jiang+ | 4.5 | core | arxiv |
 | 🔥 | [QuantWAMs: Calibrating at the Right Granularity for World Ac](http://arxiv.org/abs/2607.28405v1) | World Action Models (WAMs) jointly predict future observatio | Jiacheng Zhou, Jinfan Lv+ | 4.5 | core | arxiv |
@@ -503,6 +508,8 @@
 | 🔥 | [Training Expressive Video Diffusion World Models from Scratc](http://arxiv.org/abs/2612.06312v1) | Autoregressive video diffusion has emerged as a promising ap | Jerry Xiong, Ying Shen+ | 4.4 | core | arxiv |
 | 🔥 | [RoboLINE: Learning Interaction-Aware Navigation from Egocent](http://arxiv.org/abs/2612.06297v1) | For general-purpose and humanoid robots to be useful in huma | Mingfei Chen, Amrita Mazumdar+ | 4.4 | core | arxiv |
 | 🔥 | [Decodable, Not Transferable: Latent Actions Across Worlds](http://arxiv.org/abs/2612.06101v1) | Latent action models aim to make unlabeled video useful for  | Alessio Colombo, May Lee+ | 4.4 | core | arxiv |
+| 🔥 | [Beyond Pixels: Grounding Video World Models with State-Centr](http://arxiv.org/abs/2612.07837v1) | Video world models are trained to predict future video frame | Alyx Liao, Vaclav Volhejn+ | 4.4 | core | arxiv |
+| 🔥 | [EMG: Towards Expressive and Open-World Multimodal Scene Grap](http://arxiv.org/abs/2612.07782v1) | Traditional video scene graphs remain largely constrained to | Xuanming Cui, Chionh Wei Peng+ | 4.4 | core | arxiv |
 | 🔥 | [Parallel Decoding Distillation for Fast Image and Video Gene](http://arxiv.org/abs/2607.26004v1) | Generation in video diffusion or flow models is computationa | Neta Shaul, Chao Liu+ | 4.3 | core | arxiv |
 | 🔥 | [Mitigating Compounding Error via Video Representation Regula](http://arxiv.org/abs/2607.27036v1) | Video diffusion-based world models enable long autoregressiv | Taiye Chen, Qi Zhang+ | 4.3 | core | arxiv |
 | 🔥 | [Multistage spatio-temporal fusion network for action recogni](https://www.semanticscholar.org/paper/db6de2efa1a3733679f93d41488706f14031772f) | In the field of action recognition, current mainstream metho | Xin Lan, Longye Wang+ | 4.3 | core | semantic_scholar |
@@ -698,6 +705,7 @@
 | 🔥 | [DriveBlox: Driving Video Generation from Code-Defined Blocks](http://arxiv.org/abs/2612.04169v1) | Video generative models promise driving simulators that can  | Min-Seop Kwak, Hyelin Nam+ | 4.1 | core | arxiv |
 | 🔥 | [Divide and Accelerate: Exploiting Source-Target Asymmetry fo](http://arxiv.org/abs/2612.06310v1) | Modern video editing models are typically built upon pretrai | Hao Phung, Matan Levy+ | 4.1 | core | arxiv |
 | 🔥 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- an](http://arxiv.org/abs/2612.06223v1) | The Joint-Embedding Predictive Architecture (JEPA) is a new  | Andy Zeyi Liu, Haoran Sun+ | 4.1 | core | arxiv |
+| 🔥 | [Where Displacement Evidence Survives: Photon-Limited Alignme](http://arxiv.org/abs/2612.07646v1) | Single-photon sensors enable low-light video sensing without | Samuel Shi Jie Then, Li Shen+ | 4.1 | core | arxiv |
 | 🔥 | [ReViV: Reconstructing the Viewer and the View in 4D from Mon](http://arxiv.org/abs/2607.17790v1) | Egocentric devices, such as wearable front-facing cameras, p | Xiaozhong Lyu, Gen Li+ | 4.0 | exploratory | arxiv |
 | 🔥 | [Quality Action Assurance: Multimodal Verification of Examine](http://arxiv.org/abs/2607.19063v1) | Objective Structured Clinical Examinations (OSCEs) are the g | Harry Rogers, Sally Shiels+ | 4.0 | core | arxiv |
 | 🔥 | [Learning Explicit Physical Parameter Control and Benchmarkin](http://arxiv.org/abs/2607.18924v1) | Recent advances in image-to-video generation have improved v | Yanxun Li, Hao Wen+ | 4.0 | exploratory | arxiv |
@@ -759,6 +767,8 @@
 | 📎 | [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Hum](http://arxiv.org/abs/2611.26420v1) | A central goal of humanoid robotics is for robots to perform |  EngineAI | 3.9 | core | arxiv |
 | 📎 | [CohereWorld: Reinforcing Spatial and Long-Horizon Consistenc](http://arxiv.org/abs/2612.02452v1) | Interactive video world models often struggle to preserve sc | Junyuan Xiao, Yawen Shao+ | 3.9 | core | arxiv |
 | 📎 | [GazeAhead: Future Gaze Anticipation in Driving Scenes](http://arxiv.org/abs/2612.04146v1) | Driver gaze models can provide cues about which parts of a d | Dionysios Kritharoulas, Arkady Zgonnikov+ | 3.9 | core | arxiv |
+| 📎 | [Denoising Predictive Coding: End-to-End Generative World Mod](http://arxiv.org/abs/2612.07941v1) | World models predict how an environment evolves from past ob | Dongwon Kim, Yeho Gwon+ | 3.9 | core | arxiv |
+| 📎 | [GeoStitch: One Geometry to Stitch Them All](http://arxiv.org/abs/2612.07843v1) | Image and video stitching methods align overlapping views wi | Yihua Li, Mingyang Song+ | 3.9 | core | arxiv |
 | 📎 | [PSAM: Parameter-Free Spatiotemporal Attention Mechanism for ](https://www.semanticscholar.org/paper/3711f35824427708f33895b6529bb278c18de98b) | Spatiotemporal attention learning has always been a challeng | Fuwei Zhang, Ruo-Mei Wang+ | 3.8 | expanded | semantic_scholar |
 | 📎 | [MeanFlowNFT: Bringing Forward-Process RL to Average-Velocity](http://arxiv.org/abs/2607.15273v1) | MeanFlow generators achieve fast few-step sampling by predic | Yushi Huang, Xiangxin Zhou+ | 3.8 | core | arxiv |
 | 📎 | [MAGiSt3R: Multi-Agent Feed-forward 3D Reconstruction from Mo](http://arxiv.org/abs/2607.15211v1) | This paper presents MAGiSt3R, a multi-agent 3D reconstructio | Ziren Gong, Xiaohan Li+ | 3.8 | core | arxiv |
@@ -817,6 +827,7 @@
 | 📎 | [Guidance as Variance Matching](http://arxiv.org/abs/2611.34801v1) | Guidance repels the prediction of a diffusion model away fro | Ali Backour, Artem Lukoianov+ | 3.8 | core | arxiv |
 | 📎 | [Beyond perceptual quality: estimating the fidelity of surgic](http://arxiv.org/abs/2612.02192v1) | Restored surgical video is usually evaluated without ground  | Bowen Xiang, Xiao Yu+ | 3.8 | core | arxiv |
 | 📎 | [CORO-V: Consistent Orientations of Multiple Objects in Video](http://arxiv.org/abs/2612.04204v1) | The orientations of objects in a video are not independent:  | Taha Koleilat, Alborz Rezazadeh Sereshkeh+ | 3.8 | core | arxiv |
+| 📎 | [Re-Aim: Correcting Trajectory Drift in Frozen Video World Mo](http://arxiv.org/abs/2612.07976v1) | Camera-controlled video world models enable long-horizon sce | Alican Karaomer, Yordanka Velikova+ | 3.8 | core | arxiv |
 | 📎 | [ViASNet: A Video Ad Saliency Network for Predicting Dynamic ](http://arxiv.org/abs/2605.29302v1) | The digital media landscape has seen a pervasive shift towar | Jianping Ye, Michel Wedel | 3.7 | expanded | arxiv |
 | 📎 | [Genflow Ad Studio: A Compound AI Architecture for Brand-Alig](http://arxiv.org/abs/2605.16748v1) | Recent advancements in generative video models demonstrate h | Debanshu Das, Lavi Nigam+ | 3.7 | exploratory | arxiv |
 | 📎 | [Learning Face–Hand Interaction With a Convolutional Network ](https://www.semanticscholar.org/paper/075576f9c5f52bf17751c4862834a56290e4749d) | Understanding sign language requires careful consideration o | Jiin Takeda, N. Mukai+ | 3.7 | core | semantic_scholar |
@@ -923,6 +934,8 @@
 | 📎 | [DesignOrbit: Exploring the Unseen Sides of a Design in Conte](http://arxiv.org/abs/2611.41904v1) | Rapid prototyping and pre-visualization are critical in arch | I-Ting Tsai, Abe Davis+ | 3.6 | core | arxiv |
 | 📎 | [Unified Multi-view Reconstruction and View Synthesis for Sca](http://arxiv.org/abs/2612.02440v1) | Multi-view visual geometry learning has made rapid progress, | Hanzhe Hu, Shubham Tulsiani | 3.6 | core | arxiv |
 | 📎 | [SparkStreamer: A unified acceleration framework for streamin](http://arxiv.org/abs/2612.04263v1) | MiniMax-H3, a 33B diffusion model, generates video with ster | Yuxi Liu, Zhengyang Huang+ | 3.6 | core | arxiv |
+| 📎 | [EgoNavFlow: Generative Egocentric Forecasting for Indoor Way](http://arxiv.org/abs/2612.07645v1) | Anticipating human movement from first-person observations c | Lin Che, Ming Yan+ | 3.6 | core | arxiv |
+| 📎 | [PokéWorld: Training Video World Models for an Hours-Long Rol](http://arxiv.org/abs/2612.07628v1) | Video world models show plausible generation following inter | Minhyuk Hwang, Joonghyuk Shin+ | 3.6 | exploratory | arxiv |
 | 📎 | [A Deep Learning Based Approach to Real Time Video Content An](https://www.semanticscholar.org/paper/5a5505995fce05952158e1df54ec57d0e0150d8b) | This study explores the integration of deep learning based a | A. Kuncoro, S. Siswanto+ | 3.5 | expanded | semantic_scholar |
 | 📎 | [Neuro-Prismatic Video Models for Causality-Aware Action Reco](https://www.semanticscholar.org/paper/3c101fad76600998d739be5500075ef386087a50) | Video-based action recognition for neural rehabilitation—spa | Hend Alshaya | 3.5 | expanded | semantic_scholar |
 | 📎 | [Artificial Intelligence-Based Visualization System for Preci](https://www.semanticscholar.org/paper/a36e9843d1cca4b2936cf182a4511fb64e858063) | With the widespread application of AI in sports training, th | Shuiting Pei | 3.5 | core | semantic_scholar |
@@ -1016,6 +1029,7 @@
 | 📎 | [MemHand: Memory-Enhanced World-Space Hand Motion Reconstruct](http://arxiv.org/abs/2611.32876v1) | Recovering the continuous world-space motion of both hands f | Junyi Ma, Zhangshuo Qi+ | 3.4 | exploratory | arxiv |
 | 📎 | [Blur2Dynamics: Adapting Video Encoders to Infer Latent-Video](http://arxiv.org/abs/2611.41561v1) | Blur-to-video generation is a challenging inverse problem wh | Harshana Weligampola, Tharindu Wickramasinghe+ | 3.4 | exploratory | arxiv |
 | 📎 | [PhysVerse: Deformable Simulation-Ready 4D World Modeling fro](http://arxiv.org/abs/2612.04049v1) | World modeling aims to predict future observations while ret | Changjing Liu, Yiming Huang+ | 3.4 | exploratory | arxiv |
+| 📎 | [BLIP-Live-Jev: Learning Jev-Style Response Decision Controll](http://arxiv.org/abs/2612.07612v1) | Proactive streaming video assistants must repeatedly decide  | Kanchana Ranasinghe, Artemis Panagopoulou+ | 3.4 | exploratory | arxiv |
 | 📎 | [Motion-Conditioned Multi-View Fusion for Myocardial Infarcti](http://arxiv.org/abs/2607.15268v1) | Myocardial infarction (MI) remains a leading cause of mortal | Guang Yang, Wentian Xu+ | 3.3 | core | arxiv |
 | 📎 | [Robust Multimodal Dynamic Object Segmentation](http://arxiv.org/abs/2607.18153v1) | Dynamic object segmentation plays a critical role in many vi | Zhe Xin, Hanzhi Chang+ | 3.3 | core | arxiv |
 | 📎 | [Latent Riemannian Flow Matching for Geometry-Grounded 3D Fou](http://arxiv.org/abs/2607.19120v1) | Geometric foundation models, such as the Visual Geometry Gro | Lisa Weijler, Irene Ballester+ | 3.3 | core | arxiv |
@@ -1084,6 +1098,7 @@
 | 📎 | [Demographic bias and likelihood-ratio calibration in forensi](http://arxiv.org/abs/2611.37694v1) | Face recognition scores in forensic casework are increasingl | Zeno J. M. H. Geradts | 3.3 | core | arxiv |
 | 📎 | [CoRest: Multi-View Image Restoration with Geometric Guidance](http://arxiv.org/abs/2612.02445v1) | Multi-view image collections often contain both sharp and de | Yu-Ju Tsai, Lee Hsin-Ying+ | 3.3 | core | arxiv |
 | 📎 | [Resolving Set-Valued 3D Visual Grounding in 2D with One Visi](http://arxiv.org/abs/2612.02382v1) | Name-free 3D visual grounding identifies objects from descri | Yatharth Agarwal, Vijay Raghunathan | 3.3 | core | arxiv |
+| 📎 | [Tracking-by-text: Supplementing Appearance-based Object Trac](http://arxiv.org/abs/2612.07918v1) | Tracking objects in egocentric video provides rich informati | Aarush Umap, Bharath Hariharan | 3.3 | core | arxiv |
 | 📎 | [SAR Image and Video Colorization Using Deep Learning for Def](https://www.semanticscholar.org/paper/62188eec2effa21f560d2f95b1a511132382274b) | Synthetic Aperture Radar (SAR) is widely used in defence and | Deep Chakraborty | 3.2 | expanded | semantic_scholar |
 | 📎 | [FilmWorld: Agentic Novel-to-Film Generation through Dynamic ](http://arxiv.org/abs/2607.19038v1) | Translating novels into films poses a grand challenge for ge | Jialong Zuo, Haotong Zuo+ | 3.2 | exploratory | arxiv |
 | 📎 | [RSC-GestureNet: Reliability-Aware Selective Causal Recogniti](http://arxiv.org/abs/2608.02200v1) | Traffic police gestures are safety-critical perception cues  | Cheng Li, Renjun Gao+ | 3.2 | exploratory | arxiv |
@@ -1103,6 +1118,8 @@
 | 📎 | [Temporal Contrastive Alignment of EEG and Naturalistic Video](http://arxiv.org/abs/2611.26258v1) | Neural tracking, the temporal alignment between a continuous | Yuanyuan Yao, Simon Geirnaert+ | 3.2 | expanded | arxiv |
 | 📎 | [Atunda: Building an Afrogenic Dance Movement Dataset for AI-](http://arxiv.org/abs/2611.34649v1) | This paper introduces Atunda, the first systematically colle | Diego Carrascosa, Tristan Pank+ | 3.2 | exploratory | arxiv |
 | 📎 | [Foundation Model-Enhanced Reliability-Aware Hierarchical Mul](http://arxiv.org/abs/2612.06082v1) | Lung ultrasound (LUS) has considerable potential for assessi | Jin Yang, Benjamin Tran+ | 3.2 | core | arxiv |
+| 📎 | [MaskWM: Object-Centric World Modeling via Mask-Derived Geome](http://arxiv.org/abs/2612.07627v1) | A key question in visual world modeling is how to represent  | Kyungrae Kang, Hyunuk Shin+ | 3.2 | exploratory | arxiv |
+| 📎 | [Flow Equivariant State Space Model](http://arxiv.org/abs/2612.07622v1) | Selective state space models such as Mamba process data effi | Chengrong Ye, Xinyan Gong+ | 3.2 | exploratory | arxiv |
 | 📎 | [SpaceTime-SonoNet: efficient classification of ultra-sound v](https://www.semanticscholar.org/paper/c2ac4ecc4c1b5706586840cfdf2563ef23b7f0e4) | Abstract In this paper, we extend the SonoNet architecture t | Matteo Interlando, L. Zini+ | 3.1 | core | semantic_scholar |
 | 📎 | [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1) | Assembly action understanding is a key enabler for effective | Hao Zheng, Jinyi Huang+ | 3.1 | expanded | arxiv |
 | 📎 | [Real-time optimal control with shallow recurrent decoder net](http://arxiv.org/abs/2607.19302v1) | Controlling dynamical systems in real-time across multiple s | Matteo Tomasetto, Francesco Braghin+ | 3.1 | core | arxiv |
@@ -1145,6 +1162,7 @@
 | 📎 | [TITAN: DRL-Based Dynamic Scheduling and Resource Allocation ](http://arxiv.org/abs/2611.27560v1) | Tactile Internet (TI) applications require ultra-reliable, l | Qingrui Fan, Vineet Gokhale+ | 3.1 | core | arxiv |
 | 📎 | [DexLatentWorld: 3D Cross-Embodiment Latent Action World Mode](http://arxiv.org/abs/2611.30907v1) | World models facilitate planning and control in robotic mani | Vinay Udit Mohan, Xuchuan Huang+ | 3.1 | exploratory | arxiv |
 | 📎 | [Exploratory Midtraining for Robot Policies](http://arxiv.org/abs/2611.33130v1) | Robot policies predominantly learn from human-collected data |  Kshitiz, Zheyuan Hu+ | 3.1 | core | arxiv |
+| 📎 | [StaDy: Factorizing the World into Static and Dynamic via Lik](http://arxiv.org/abs/2612.07632v1) | Latent action models (LAMs) aim to learn compact representat | Frank Fundel, Thomas Ressler-Antal+ | 3.1 | core | arxiv |
 | 📎 | [Rethinking Model Complexity: Contrastive Frame Embedding in ](https://www.semanticscholar.org/paper/51409999d92d79a4f4d7434f485240ea75c378f9) | Ejection fraction (EF) is a key indicator of left ventricula | Shaunna Wang, Yishan Zhong+ | 3.0 | expanded | semantic_scholar |
 | 📎 | [DEPART: Multi-Task Interpretable Depression and Parkinson's ](https://www.semanticscholar.org/paper/0bfe9911a151c82a1c959fed5a9a4366db95992e) | Automated video-based detection of cognitive disorders can e | E. Ryumina, A. Axyonov+ | 3.0 | expanded | semantic_scholar |
 | 📎 | [Classification of Smartphone Interaction Using Multimodal Ph](https://www.semanticscholar.org/paper/9949b1b648710498043c3c4eb3efeff60f209d3d) | Distinct smartphone interaction behaviors, like short-form v | Prakash Mishra, Vaibhav Kagathara+ | 3.0 | expanded | semantic_scholar |
@@ -1237,6 +1255,7 @@
 | 📎 | [Dynamic bigraphical Matérn--Whittle processes: learning depe](http://arxiv.org/abs/2611.18454v1) | Many studies record several variables at the same sites over | Alokesh Manna, Debangan Dey | 2.8 | core | arxiv |
 | 📎 | [Run it Back: Autoregression vs. Video Diffusion for Final-Co](http://arxiv.org/abs/2611.21521v1) | Low-likelihood, high-impact extremes are projected to increa | Jerry Lin, Elizabeth A. Barnes | 2.8 | core | arxiv |
 | 📎 | [Cap-and-Track: Optimizing LLM Inference Request Dispatch Acr](http://arxiv.org/abs/2611.24891v1) | A fixed dispatch rate for LLM inference becomes stale as ser | Benjamin Novotny, Doug Szeto+ | 2.8 | core | arxiv |
+| 📎 | [EIDORA: The Embedding Space Explorer for Collection Data](http://arxiv.org/abs/2612.07877v1) | EIDORA is a desktop application for the exploratory visual a | Tillmann Ohm | 2.8 | core | arxiv |
 | 📎 | [The Lift Spectrum: How Measurement-to-Space Adaptivity Shape](http://arxiv.org/abs/2607.22077v1) | Single-pixel sensing encodes a scene as a short sequence of  | Yuyuan Han, Jingwei Li+ | 2.7 | exploratory | arxiv |
 | 📎 | [Multi-Task Multi-Frame Visual Piano Transcription](http://arxiv.org/abs/2608.03419v1) | Audio-based piano transcription performs well on onset, pitc | Yonghyun Kim, Hoyeol Sohn+ | 2.7 | exploratory | arxiv |
 | 📎 | [Dynamic token sparsification and cross-path attention-based ](https://www.semanticscholar.org/paper/bcfa037c34de1440c17e5682eb24373628cecd5b) | The SlowFast network effectively models spatial and temporal | Junxin Luo, Longye Wang+ | 2.7 | expanded | semantic_scholar |
@@ -1321,6 +1340,7 @@
 | 📎 | [Vortex-Like Patterns in Coupled-Oscillator Networks and Neur](http://arxiv.org/abs/2611.41630v1) | The dynamics of brain networks include complex and coordinat | Ramón Nartallo-Kaluarachchi, David Beers+ | 2.6 | core | arxiv |
 | 📎 | [RealMobility-117K: A Realistic Articulated Object Dataset vi](http://arxiv.org/abs/2611.41540v1) | Articulated objects are important for games, virtual reality | Puxin Yan, Hui-Ze Tan+ | 2.6 | exploratory | arxiv |
 | 📎 | [POC flux without sediment traps: estimation from autonomous ](http://arxiv.org/abs/2612.02275v1) | Particulate organic carbon (POC) sinking to the depths of th | Radost Waszkiewicz, Jan Turczynowicz+ | 2.6 | core | arxiv |
+| 📎 | [Generation of finite-wave-vector spin waves by magnetoacoust](http://arxiv.org/abs/2612.07746v1) | Conventional microwave antennas select the wave vector of ex | Kawa Noman, Matthias Schweizer+ | 2.6 | core | arxiv |
 | 📎 | [TriWorldBench: A Tri-View Consistency Perspective on Embodie](http://arxiv.org/abs/2609.26314v1) | Embodied world models predict the outcomes of robot actions  | Xuanyi Liu, Haofeng Wang+ | 2.5 | exploratory | arxiv |
 
 ## 2025 (107 papers)
