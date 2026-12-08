@@ -4,12 +4,12 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-1832-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-894-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-938-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1505-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-1851-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-906-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-945-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1524-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-322-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-07-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-08-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **1832** |
-| 🔥 Core Papers | **894** |
-| 📎 Strongly Related | **938** |
-| 🆕 New This Month | **72** |
-| 📡 arXiv | 1505 |
+| 📚 Total Papers | **1851** |
+| 🔥 Core Papers | **906** |
+| 📎 Strongly Related | **945** |
+| 🆕 New This Month | **91** |
+| 📡 arXiv | 1524 |
 | 🔬 Semantic Scholar | 322 |
 | 🔗 CrossRef Enriched | 24 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-07 09:42:19 |
+| ⏰ Last Updated | 2026-12-08 11:49:04 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1334 papers)</summary>
+<summary>📅 2026 (1353 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [GROVE: Growing and Reasoning over Temporally Strat](http://arxiv.org/abs/2608.02392v1) | A wearable assistant should both answer questions about its visual his | Sitong Gong, Caixin Kang+ | 5.5 |
 | 🔥 | [Video-DeepResearch: Towards the Next-Generation Mu](http://arxiv.org/abs/2608.03979v1) | We introduce Video-DeepResearch (Video-DR), extending multimodal agent | Zhen Fang, Yu Zeng+ | 5.5 |
 
-*Showing 12 of 1334 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1353 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 
