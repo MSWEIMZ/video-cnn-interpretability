@@ -1,10 +1,10 @@
 # 📚 完整论文列表 — Video CNN/XAI Research Hub
 
-> 最后更新: 2026-12-08 11:49:04 | 共 1851 篇
+> 最后更新: 2026-12-09 12:35:14 | 共 1867 篇
 
 ---
 
-## 2026 年 (1353 篇)
+## 2026 年 (1369 篇)
 
 | 标签 | 标题 | 摘要 | 作者 | 分数 | 查询类型 | 来源 |
 |------|------|------|------|----------|------|--------|
@@ -39,6 +39,7 @@
 | 🔥 | [High Dynamic Range Video Quality Assessment: A Large Scale B](http://arxiv.org/abs/2612.07663v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于构建或评估基准并比较不同方法。 | Zhaoyi Tian, Zihao Zhou+ | 5.5 | core | arxiv |
 | 🔥 | [MIRAGE: Unlocking Proactive Video Understanding from Image S](http://arxiv.org/abs/2612.11602v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Moritz Böhle, Hedi Ben Younes+ | 5.5 | core | arxiv |
 | 🔥 | [TEMPURA: TEMPoral Understanding via Rerouting of Activations](http://arxiv.org/abs/2612.11552v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Keanu Nichols, Dahye Kim+ | 5.5 | core | arxiv |
+| 🔥 | [Program2Video: Visual Programs as a Unified Vocabulary for C](http://arxiv.org/abs/2612.13678v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Niladri Shekhar Dutt, Hyeonho Jeong+ | 5.5 | core | arxiv |
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Zehua Chen, Junyou Wang+ | 5.4 | core | arxiv |
 | 🔥 | [LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimod](http://arxiv.org/abs/2608.24845v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于构建或评估基准并比较不同方法。 | Andreas Hochlehnert, Marianna Nezhurina+ | 5.4 | core | arxiv |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Federico Spurio, Olga Zatsarynna+ | 5.4 | core | arxiv |
@@ -121,6 +122,7 @@
 | 🔥 | [Clay4D: A Video Dataset of Whole-Body and Hand Interactions ](http://arxiv.org/abs/2612.06274v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于构建或评估基准并比较不同方法。 | Zhewen Zheng, Simon Minami+ | 5.2 | core | arxiv |
 | 🔥 | [PIVOT: A Unified Agentic Framework for Streaming Long-Video ](http://arxiv.org/abs/2612.07981v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Qiushi Lyu, Qianlan Yang+ | 5.2 | core | arxiv |
 | 🔥 | [VDSG: Towards Comprehensive Dense Video Caption Evaluation f](http://arxiv.org/abs/2612.07641v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Runpeng Wang, Ruibin Wang+ | 5.2 | core | arxiv |
+| 🔥 | [FORGE-Bench: Factory-Oriented Reasoning and Generation Evalu](http://arxiv.org/abs/2612.13637v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Donggang Li, Yifan Zhou+ | 5.2 | core | arxiv |
 | 🔥 | [MirrorWorld: Taming Video Diffusion Models for Mirror Reflec](http://arxiv.org/abs/2608.07463v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Youjun Zhao, Alex Warren+ | 5.1 | core | arxiv |
 | 🔥 | [TraVEL: Trajectory-Guided Video Embedding Learning for Drivi](http://arxiv.org/abs/2608.13495v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Yi-Chung Chen, Philip Jacobson+ | 5.1 | core | arxiv |
 | 🔥 | [FusionCLIP: Multimodal Contrastive Pretraining for Fusion Pl](http://arxiv.org/abs/2611.09493v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于分析模型依据及关键空间或时间区域。 | Qiang Chen, Xiao Wang+ | 5.1 | core | arxiv |
@@ -228,6 +230,8 @@
 | 🔥 | [Behavioral Hijacking of World Models](http://arxiv.org/abs/2612.04135v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Shaoyang Zhang, Haoran Dai+ | 4.9 | core | arxiv |
 | 🔥 | [DDMD-V: Distilling Uniform Discrete Diffusion Models into a ](http://arxiv.org/abs/2612.06298v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Jinbin Bai, Yuanzhi Zhu+ | 4.9 | core | arxiv |
 | 🔥 | [IPE: Inverse Physics Engine for Video](http://arxiv.org/abs/2612.06280v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Nuo Chen, Bangya Liu+ | 4.9 | core | arxiv |
+| 🔥 | [WearAct: Streaming, High-Quality and Interactive Video Virtu](http://arxiv.org/abs/2612.13700v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Mengting Chen, Zuan Gao+ | 4.9 | core | arxiv |
+| 🔥 | [ALiBi-Bench: Activity-Linked Inter-location Benchmark for Co](http://arxiv.org/abs/2612.13455v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于构建或评估基准并比较不同方法。 | Kei Katsumata, Hina Kogure+ | 4.9 | core | arxiv |
 | 🔥 | [A Very Big Video Reasoning Suite](http://arxiv.org/abs/2602.20159v2) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Maijunxian Wang, Ruisi Wang+ | 4.8 | exploratory | arxiv |
 | 🔥 | [HyperClaim: Fine-Grained Cross-Modal Hypergraph Reasoning fo](http://arxiv.org/abs/2607.28375v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于完成识别或分类任务并评估模型表现。 | Xiangbo Wang, Jiasheng Zhang+ | 4.8 | core | arxiv |
 | 🔥 | [Kinematic Knowledge Maps for Pattern Alignment: Structured L](http://arxiv.org/abs/2608.20969v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Chen Dong, He Zonglin+ | 4.8 | core | arxiv |
@@ -294,6 +298,7 @@
 | 🔥 | [DiffRAC: Repetitive Action Counting with Video Diffusion Mot](http://arxiv.org/abs/2611.41907v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Junyuan Xiao, Guangmo Yi+ | 4.7 | core | arxiv |
 | 🔥 | [Navigation Code World Model: Decoupling Semantic Path Planni](http://arxiv.org/abs/2611.41729v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Hongjin Chen, Liangwei Qin+ | 4.7 | core | arxiv |
 | 🔥 | [Time-Reversal On-Policy Distillation for Video LLMs](http://arxiv.org/abs/2612.01875v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于分析模型依据及关键空间或时间区域。 | Samyak Jha, Harshvardhan Saini+ | 4.7 | expanded | arxiv |
+| 🔥 | [Improving Hybrid Attention for Efficient Autoregressive Vide](http://arxiv.org/abs/2612.13428v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Liuzhou Zhang, Disen Lan+ | 4.7 | core | arxiv |
 | 🔥 | [Effects of Different Attention Mechanisms Applied on 3D Mode](https://arxiv.org/abs/2601.10854) | 本文聚焦视频动作识别与时空建模，采用分解式时空卷积，主要用于完成识别或分类任务并评估模型表现。 | Mohammad Rasras, Iuliana Marin+ | 4.6 | core | semantic_scholar |
 | 🔥 | [fMRI2Face: A Full-HD fMRI-Video Dataset and Geometry-Guided ](http://arxiv.org/abs/2607.22302v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于构建或评估基准并比较不同方法。 | Jingyang Huo, Xiangru Huang+ | 4.6 | core | arxiv |
 | 🔥 | [Spatio-Temporal Conditional Denoising Transformer for Modali](http://arxiv.org/abs/2607.24701v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Andong Lu, Ziyi Zha+ | 4.6 | core | arxiv |
@@ -343,6 +348,7 @@
 | 🔥 | [FastLVU: Fast Long-Video Understanding via Parametric Memory](http://arxiv.org/abs/2612.06169v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Chuiyun Wu, Pengfei Chen+ | 4.6 | core | arxiv |
 | 🔥 | [BioGait: Biomechanically Informed Spatiotemporal Representat](http://arxiv.org/abs/2612.07929v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Jinrui Fang, Mingke Tian+ | 4.6 | core | arxiv |
 | 🔥 | [EgoIDK: Benchmarking Abstention under Missing Visual Evidenc](http://arxiv.org/abs/2612.11598v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于构建或评估基准并比较不同方法。 | Davide Berasi, Luca Zanella+ | 4.6 | core | arxiv |
+| 🔥 | [Robust, Then Precise: Making Video Models Great Point Tracke](http://arxiv.org/abs/2612.13468v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Kolja Bauer, Björn Ommer | 4.6 | core | arxiv |
 | 🔥 | [Physics-Based Deep Spatiotemporal Hyperlocal Radar Nowcastin](http://arxiv.org/abs/2607.16080v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Akshay Sunil, Muhammed Rashid+ | 4.5 | core | arxiv |
 | 🔥 | [Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diff](http://arxiv.org/abs/2607.28611v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Chongjian Ge, Hanwen Jiang+ | 4.5 | core | arxiv |
 | 🔥 | [QuantWAMs: Calibrating at the Right Granularity for World Ac](http://arxiv.org/abs/2607.28405v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Jiacheng Zhou, Jinfan Lv+ | 4.5 | core | arxiv |
@@ -718,6 +724,8 @@
 | 🔥 | [Surface-Structured Deformation Graphs for Dynamic 3D Gaussia](http://arxiv.org/abs/2612.11546v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Van Bang Nguyen, Duc Manh Do+ | 4.1 | core | arxiv |
 | 🔥 | [CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over V](http://arxiv.org/abs/2612.11489v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Yinhao Wu, Chu Chen+ | 4.1 | core | arxiv |
 | 🔥 | [LECAT: Latent Error Correction for Atmospheric Turbulence Vi](http://arxiv.org/abs/2612.11457v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Pratyush Uppuluri, Naman Saxena+ | 4.1 | core | arxiv |
+| 🔥 | [Twin-in-the-Loop: Digital Twins as Persistent Shared State f](http://arxiv.org/abs/2612.13701v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于分析模型依据及关键空间或时间区域。 | Byungjun Kim, Hyunsoo Cha+ | 4.1 | core | arxiv |
+| 🔥 | [Vision-language models as zero-shot annotators for animal po](http://arxiv.org/abs/2612.13460v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Genji Kawakita | 4.1 | core | arxiv |
 | 🔥 | [ReViV: Reconstructing the Viewer and the View in 4D from Mon](http://arxiv.org/abs/2607.17790v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Xiaozhong Lyu, Gen Li+ | 4.0 | exploratory | arxiv |
 | 🔥 | [Quality Action Assurance: Multimodal Verification of Examine](http://arxiv.org/abs/2607.19063v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Harry Rogers, Sally Shiels+ | 4.0 | core | arxiv |
 | 🔥 | [Learning Explicit Physical Parameter Control and Benchmarkin](http://arxiv.org/abs/2607.18924v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于构建或评估基准并比较不同方法。 | Yanxun Li, Hao Wen+ | 4.0 | exploratory | arxiv |
@@ -734,6 +742,7 @@
 | 🔥 | [GraphEP: A Calibrated Data System and Benchmark for Learning](http://arxiv.org/abs/2611.26551v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于构建或评估基准并比较不同方法。 | Matteo Baldan, Chiara D'Ercoli+ | 4.0 | core | arxiv |
 | 🔥 | [EgoCaptioner: Towards Comprehensive and Fine-Grained Egocent](http://arxiv.org/abs/2611.26380v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于分析模型依据及关键空间或时间区域。 | Yuqi Tang, Yang Shi+ | 4.0 | exploratory | arxiv |
 | 🔥 | [VMSA: Video Memory Skill Agent for Long Video Understanding](http://arxiv.org/abs/2611.27381v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Changin Choi, Jungwon Park+ | 4.0 | exploratory | arxiv |
+| 🔥 | [PrototypeBench: Real-World Robot Evaluation with Reproducibl](http://arxiv.org/abs/2612.13404v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Guoyang Xia, Kun Peng+ | 4.0 | core | arxiv |
 | 📎 | [SM4RT: Learning Structured Motion Geometry for 4D Reconstruc](http://arxiv.org/abs/2607.22534v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Shing Ho J. Lin, Wenzhao Zheng+ | 3.9 | core | arxiv |
 | 📎 | [From Local Payoffs to Global Instabilities: A Spectral Carto](http://arxiv.org/abs/2607.24638v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ozgur Aydogmus | 3.9 | core | arxiv |
 | 📎 | [From Passive Video to Editable Experience: Physically Ground](http://arxiv.org/abs/2607.26903v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Jia Luo | 3.9 | core | arxiv |
@@ -781,6 +790,8 @@
 | 📎 | [GazeAhead: Future Gaze Anticipation in Driving Scenes](http://arxiv.org/abs/2612.04146v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Dionysios Kritharoulas, Arkady Zgonnikov+ | 3.9 | core | arxiv |
 | 📎 | [Denoising Predictive Coding: End-to-End Generative World Mod](http://arxiv.org/abs/2612.07941v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Dongwon Kim, Yeho Gwon+ | 3.9 | core | arxiv |
 | 📎 | [GeoStitch: One Geometry to Stitch Them All](http://arxiv.org/abs/2612.07843v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Yihua Li, Mingyang Song+ | 3.9 | core | arxiv |
+| 📎 | [VAGA: Towards Scalable Subtask Supervision for Robot Foundat](http://arxiv.org/abs/2612.13611v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Zijing Hu, Fengda Zhang+ | 3.9 | core | arxiv |
+| 📎 | [What Memory Do World Models Need?](http://arxiv.org/abs/2612.13504v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Mingxuan Cui, Shihua Zhang+ | 3.9 | core | arxiv |
 | 📎 | [PSAM: Parameter-Free Spatiotemporal Attention Mechanism for ](https://www.semanticscholar.org/paper/3711f35824427708f33895b6529bb278c18de98b) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于完成识别或分类任务并评估模型表现。 | Fuwei Zhang, Ruo-Mei Wang+ | 3.8 | expanded | semantic_scholar |
 | 📎 | [MeanFlowNFT: Bringing Forward-Process RL to Average-Velocity](http://arxiv.org/abs/2607.15273v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Yushi Huang, Xiangxin Zhou+ | 3.8 | core | arxiv |
 | 📎 | [MAGiSt3R: Multi-Agent Feed-forward 3D Reconstruction from Mo](http://arxiv.org/abs/2607.15211v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ziren Gong, Xiaohan Li+ | 3.8 | core | arxiv |
@@ -1044,6 +1055,7 @@
 | 📎 | [Blur2Dynamics: Adapting Video Encoders to Infer Latent-Video](http://arxiv.org/abs/2611.41561v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Harshana Weligampola, Tharindu Wickramasinghe+ | 3.4 | exploratory | arxiv |
 | 📎 | [PhysVerse: Deformable Simulation-Ready 4D World Modeling fro](http://arxiv.org/abs/2612.04049v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Changjing Liu, Yiming Huang+ | 3.4 | exploratory | arxiv |
 | 📎 | [BLIP-Live-Jev: Learning Jev-Style Response Decision Controll](http://arxiv.org/abs/2612.07612v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Kanchana Ranasinghe, Artemis Panagopoulou+ | 3.4 | exploratory | arxiv |
+| 📎 | [Sparsity for Streaming: Towards Real-Time Video Editing on M](http://arxiv.org/abs/2612.13358v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Zhonghao Dai, Yunfeng Wu+ | 3.4 | expanded | arxiv |
 | 📎 | [Motion-Conditioned Multi-View Fusion for Myocardial Infarcti](http://arxiv.org/abs/2607.15268v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Guang Yang, Wentian Xu+ | 3.3 | core | arxiv |
 | 📎 | [Robust Multimodal Dynamic Object Segmentation](http://arxiv.org/abs/2607.18153v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于完成识别或分类任务并评估模型表现。 | Zhe Xin, Hanzhi Chang+ | 3.3 | core | arxiv |
 | 📎 | [Latent Riemannian Flow Matching for Geometry-Grounded 3D Fou](http://arxiv.org/abs/2607.19120v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Lisa Weijler, Irene Ballester+ | 3.3 | core | arxiv |
@@ -1136,6 +1148,7 @@
 | 📎 | [Foundation Model-Enhanced Reliability-Aware Hierarchical Mul](http://arxiv.org/abs/2612.06082v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Jin Yang, Benjamin Tran+ | 3.2 | core | arxiv |
 | 📎 | [MaskWM: Object-Centric World Modeling via Mask-Derived Geome](http://arxiv.org/abs/2612.07627v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Kyungrae Kang, Hyunuk Shin+ | 3.2 | exploratory | arxiv |
 | 📎 | [Flow Equivariant State Space Model](http://arxiv.org/abs/2612.07622v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Chengrong Ye, Xinyan Gong+ | 3.2 | exploratory | arxiv |
+| 📎 | [WorldAA: A Unified Framework for World Model Evaluation and ](http://arxiv.org/abs/2612.13258v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Junshu Pan, Zhixiang Zhou+ | 3.2 | exploratory | arxiv |
 | 📎 | [SpaceTime-SonoNet: efficient classification of ultra-sound v](https://www.semanticscholar.org/paper/c2ac4ecc4c1b5706586840cfdf2563ef23b7f0e4) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Matteo Interlando, L. Zini+ | 3.1 | core | semantic_scholar |
 | 📎 | [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Hao Zheng, Jinyi Huang+ | 3.1 | expanded | arxiv |
 | 📎 | [Real-time optimal control with shallow recurrent decoder net](http://arxiv.org/abs/2607.19302v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Matteo Tomasetto, Francesco Braghin+ | 3.1 | core | arxiv |
@@ -1250,6 +1263,7 @@
 | 📎 | [How Well Do Vision-Language Scene Graphs Serve as Memory for](http://arxiv.org/abs/2611.34745v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Divyansh Pandey, Shubh Garg+ | 2.9 | core | arxiv |
 | 📎 | [Particle Forcing: Guiding Spatio-Temporal Layouts, Learning ](http://arxiv.org/abs/2611.37479v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Liang Dong, Haowen Xu+ | 2.9 | exploratory | arxiv |
 | 📎 | [VLX-Decide: A System One Model for Multimodal Agents across ](http://arxiv.org/abs/2612.11416v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Tiancheng Zhao, Peng Liu+ | 2.9 | exploratory | arxiv |
+| 📎 | [Holographic Bio-Radar for Spatiotemporal Fine-Grained Physio](http://arxiv.org/abs/2612.12766v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于系统梳理相关方法、数据集与研究趋势。 | Wei Ren, Yimeng Zhao+ | 2.9 | expanded | arxiv |
 | 📎 | [Deep Learning-Based Integrated 2D-3D Video Analysis for Haza](https://www.semanticscholar.org/paper/af46dfd33cceaa5f8d64f83162aef5a87b899774) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Dongchil Kim, Kyeongeun Seo+ | 2.8 | core | semantic_scholar |
 | 📎 | [Quantifying Rodda and Graham Gait Classification from 3D Mak](https://arxiv.org/abs/2605.11314) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | L. Reddy, Seth Donahue+ | 2.8 | core | semantic_scholar |
 | 📎 | [Analytic finite-rank corrections for singularly weighted est](http://arxiv.org/abs/2607.15256v1) | 本文聚焦视觉深度学习，采用神经网络建模与实验分析，主要用于分析模型依据及关键空间或时间区域。 | Jiajie Chen, Thomas Y. Hou | 2.8 | core | arxiv |
@@ -1273,6 +1287,7 @@
 | 📎 | [Run it Back: Autoregression vs. Video Diffusion for Final-Co](http://arxiv.org/abs/2611.21521v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于分析模型依据及关键空间或时间区域。 | Jerry Lin, Elizabeth A. Barnes | 2.8 | core | arxiv |
 | 📎 | [Cap-and-Track: Optimizing LLM Inference Request Dispatch Acr](http://arxiv.org/abs/2611.24891v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Benjamin Novotny, Doug Szeto+ | 2.8 | core | arxiv |
 | 📎 | [EIDORA: The Embedding Space Explorer for Collection Data](http://arxiv.org/abs/2612.07877v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Tillmann Ohm | 2.8 | core | arxiv |
+| 📎 | [Sound tracks of government-released videos of unidentified a](http://arxiv.org/abs/2612.13663v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Jacob Haqq-Misra, Ravi Kopparapu+ | 2.8 | core | arxiv |
 | 📎 | [The Lift Spectrum: How Measurement-to-Space Adaptivity Shape](http://arxiv.org/abs/2607.22077v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Yuyuan Han, Jingwei Li+ | 2.7 | exploratory | arxiv |
 | 📎 | [Multi-Task Multi-Frame Visual Piano Transcription](http://arxiv.org/abs/2608.03419v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Yonghyun Kim, Hoyeol Sohn+ | 2.7 | exploratory | arxiv |
 | 📎 | [Dynamic token sparsification and cross-path attention-based ](https://www.semanticscholar.org/paper/bcfa037c34de1440c17e5682eb24373628cecd5b) | 本文聚焦视频时空表征学习，采用三维卷积网络，主要用于完成识别或分类任务并评估模型表现。 | Junxin Luo, Longye Wang+ | 2.7 | expanded | semantic_scholar |
@@ -1360,6 +1375,7 @@
 | 📎 | [Generation of finite-wave-vector spin waves by magnetoacoust](http://arxiv.org/abs/2612.07746v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于完成识别或分类任务并评估模型表现。 | Kawa Noman, Matthias Schweizer+ | 2.6 | core | arxiv |
 | 📎 | [Online Neural Postselection of Fault-Tolerant Quantum Resour](http://arxiv.org/abs/2612.11713v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于分析模型依据及关键空间或时间区域。 | Hongkun Chen, Grace M. Sommers+ | 2.6 | core | arxiv |
 | 📎 | [AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-](http://arxiv.org/abs/2612.11383v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Jiahao Tian, Qingsong Xie+ | 2.6 | exploratory | arxiv |
+| 📎 | [L4Re:Low-Rank Motion Fields for Pose-Free Reconstruction of ](http://arxiv.org/abs/2612.13131v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于分析模型依据及关键空间或时间区域。 | Bingbing Hu | 2.6 | expanded | arxiv |
 | 📎 | [TriWorldBench: A Tri-View Consistency Perspective on Embodie](http://arxiv.org/abs/2609.26314v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Xuanyi Liu, Haofeng Wang+ | 2.5 | exploratory | arxiv |
 
 ## 2025 年 (107 篇)
