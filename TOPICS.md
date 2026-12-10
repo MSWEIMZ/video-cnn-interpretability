@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-09 12:35
+> 共 8 个主题 | 最后更新: 2026-12-10 15:14
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1570 | 799 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 437 | 213 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 420 | 192 | Vision Transformer / Video Transformer 的可解释性 |
+| 时序解释 | 1584 | 805 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 445 | 216 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 422 | 194 | Vision Transformer / Video Transformer 的可解释性 |
 | 动作识别可解释性 | 319 | 173 | 视频动作识别 / 分类任务的可解释性研究 |
 | 注意力与归因 | 218 | 96 | 注意力机制分析与梯度归因方法 |
 | 鲁棒性与对抗 | 141 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 131 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 113 | 48 | 视频/空间显著性检测与可视化 |
-| 未分类 | 129 | - | - |
+| 未分类 | 131 | - | - |
 
 ---
 
@@ -40,7 +40,7 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1570 篇，仅显示前 15 篇*
+*... 共 1584 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 2026 | 5.4 |
 | 🔥 | [TSPFN: A Temporal Tabular Foundation Model for Physiological](http://arxiv.org/abs/2608.31013v1) | 2026 | 5.4 |
 
-*... 共 437 篇，仅显示前 15 篇*
+*... 共 445 篇，仅显示前 15 篇*
 
 ---
 
@@ -86,13 +86,13 @@
 | 🔥 | [Video-HolmesV2: Can MLLMs Reason with Spatio-Temporal Audio-](http://arxiv.org/abs/2609.17248v1) | 2026 | 5.5 |
 | 🔥 | [QuantWM: Temporally Consistent 2-Bit KV Cache Quantization f](http://arxiv.org/abs/2609.26425v1) | 2026 | 5.5 |
 | 🔥 | [Program2Video: Visual Programs as a Unified Vocabulary for C](http://arxiv.org/abs/2612.13678v1) | 2026 | 5.5 |
+| 🔥 | [A Benchmark for Zero-Shot Temporal Action Detection with Mul](http://arxiv.org/abs/2612.15254v1) | 2026 | 5.5 |
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
 | 🔥 | [Large-scale Robustness Analysis of Video Action Recognition ](http://arxiv.org/abs/2207.01398v2) | 2022 | 5.5 |
 | 🔥 | [VRT: A Video Restoration Transformer](http://arxiv.org/abs/2201.12288v2) | 2022 | 5.5 |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 2026 | 5.4 |
-| 🔥 | [Fine tuning 3D Convolutional Networks for enhanced Action Re](https://www.semanticscholar.org/paper/5117082498715afed2125ea29c0db60380ff027c) | 2025 | 5.4 |
 
-*... 共 420 篇，仅显示前 15 篇*
+*... 共 422 篇，仅显示前 15 篇*
 
 ---
 
