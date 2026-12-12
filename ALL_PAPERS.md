@@ -1,6 +1,6 @@
 # 📚 Complete Paper List — Video CNN/XAI Research Hub
 
-> Last updated: 2026-12-11 16:16:53 | 1905 papers total
+> Last updated: 2026-12-12 15:31:43 | 1905 papers total
 
 ---
 
