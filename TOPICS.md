@@ -1,19 +1,19 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-13 14:19
+> 共 8 个主题 | 最后更新: 2026-12-14 15:29
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1602 | 816 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 448 | 217 | 网络内部单元 / 特征可视化与解剖 |
+| 时序解释 | 1609 | 818 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 452 | 219 | 网络内部单元 / 特征可视化与解剖 |
 | 视频 Transformer 可解释性 | 425 | 195 | Vision Transformer / Video Transformer 的可解释性 |
 | 动作识别可解释性 | 321 | 175 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 223 | 98 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 141 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 注意力与归因 | 224 | 99 | 注意力机制分析与梯度归因方法 |
+| 鲁棒性与对抗 | 142 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 131 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
-| 视频显著性 | 113 | 48 | 视频/空间显著性检测与可视化 |
+| 视频显著性 | 114 | 49 | 视频/空间显著性检测与可视化 |
 | 未分类 | 132 | - | - |
 
 ---
@@ -40,7 +40,7 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1602 篇，仅显示前 15 篇*
+*... 共 1609 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 2026 | 5.4 |
 | 🔥 | [TSPFN: A Temporal Tabular Foundation Model for Physiological](http://arxiv.org/abs/2608.31013v1) | 2026 | 5.4 |
 
-*... 共 448 篇，仅显示前 15 篇*
+*... 共 452 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [IVEX-WA and IVEX-MetaStack Ensemble Models: A Transfer Learn](https://www.semanticscholar.org/paper/95b40a68c7bc69ad435a644ae21803289f429352) | 2026 | 5.0 |
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 
-*... 共 223 篇，仅显示前 15 篇*
+*... 共 224 篇，仅显示前 15 篇*
 
 ---
 
@@ -170,7 +170,7 @@
 | 🔥 | [On the Robustness of Temporal Vision-Language Models for Sur](http://arxiv.org/abs/2608.14262v1) | 2026 | 4.9 |
 | 🔥 | [IntentQA: Intent Question Answering in Videos by Cognitive C](http://arxiv.org/abs/2608.23330v1) | 2026 | 4.9 |
 
-*... 共 141 篇，仅显示前 15 篇*
+*... 共 142 篇，仅显示前 15 篇*
 
 ---
 
@@ -222,4 +222,4 @@
 | 🔥 | [No-Reference Video Quality Assessment Using Multi-Pooled, Sa](https://www.semanticscholar.org/paper/0d15b4ca86a7b7a8f26c4957a8f7b86b4e5fc3e6) | 2022 | 4.8 |
 | 🔥 | [Graph-Theoretic Spatiotemporal Context Modeling for Video Sa](http://arxiv.org/abs/1707.07815v1) | 2017 | 4.8 |
 
-*... 共 113 篇，仅显示前 15 篇*
+*... 共 114 篇，仅显示前 15 篇*
