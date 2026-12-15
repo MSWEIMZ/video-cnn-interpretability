@@ -4,12 +4,12 @@
 <p align="center"><em>视频深度学习与可解释性论文自动搜集系统</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-1914-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-936-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-978-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1587-critical" alt="arXiv" />
-  <img src="https://img.shields.io/badge/Semantic_Scholar-322-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-14-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/papers-1929-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-947-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-982-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1601-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/Semantic_Scholar-323-blueviolet" alt="Semantic Scholar" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-15-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | 指标 | 数量 |
 |------|------|
-| 📚 论文总数 | **1914** |
-| 🔥 核心论文 | **936** |
-| 📎 高相关论文 | **978** |
-| 🆕 本月新增 | **154** |
-| 📡 arXiv | 1587 |
-| 🔬 Semantic Scholar | 322 |
+| 📚 论文总数 | **1929** |
+| 🔥 核心论文 | **947** |
+| 📎 高相关论文 | **982** |
+| 🆕 本月新增 | **168** |
+| 📡 arXiv | 1601 |
+| 🔬 Semantic Scholar | 323 |
 | 🔗 CrossRef 增强 | 24 |
 | ✍️ 手工整理 | 5 |
-| ⏰ 最后更新 | 2026-12-14 15:29:12 |
+| ⏰ 最后更新 | 2026-12-15 20:09:55 |
 
 ## 🏆 高影响力论文 Top 5
 
@@ -63,6 +63,7 @@
 
 | 年份 | 标题 | 摘要 | 作者 | 分数 |
 |------|------|------|------|------|
+| 2026 | [ScaleMore: Scaling Object Motion Representations for Robotic](http://arxiv.org/abs/2612.22658v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Shouwang Huang, Zihui Zhang+ | 6.1 |
 | 2026 | [MoG-VLM: Efficient Video Anomaly Detection through Motion-Gu](http://arxiv.org/abs/2610.31478v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于完成识别或分类任务并评估模型表现。 | Khaled Waleed Dawoud, Muhammad Zaigham Zaheer+ | 6.0 |
 | 2026 | [WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action](http://arxiv.org/abs/2608.20974v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Xinlin Wang, Yujiao Xiang+ | 5.8 |
 | 2026 | [Thinking Beyond Videos: Unifying Video Reasoning and Deep Re](http://arxiv.org/abs/2608.23329v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Wenqi Liu, Shijie Ma+ | 5.8 |
@@ -82,7 +83,6 @@
 | 2026 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Xiaofeng Yan, Kechen Liu+ | 5.5 |
 | 2026 | [MARS: What Retrieval Signals Are Hidden in Multimodal Large ](http://arxiv.org/abs/2609.02565v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Uicheol Jung, Juyoung Hong+ | 5.5 |
 | 2026 | [Video-HolmesV2: Can MLLMs Reason with Spatio-Temporal Audio-](http://arxiv.org/abs/2609.17248v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Zhaoyang Wei, Zipeng Wang+ | 5.5 |
-| 2026 | [QuantWM: Temporally Consistent 2-Bit KV Cache Quantization f](http://arxiv.org/abs/2609.26425v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Jiaqi Zhao, Xiaobin Hu+ | 5.5 |
 
 ## 📎 高相关论文
 
@@ -102,10 +102,11 @@
 ---
 
 <details>
-<summary>📅 2026 年 (1416 篇)</summary>
+<summary>📅 2026 年 (1430 篇)</summary>
 
 | 标签 | 标题 | 摘要 | 作者 | 分数 |
 |------|------|------|------|------|
+| 🔥 | [ScaleMore: Scaling Object Motion Representations f](http://arxiv.org/abs/2612.22658v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Shouwang Huang, Zihui Zhang+ | 6.1 |
 | 🔥 | [MoG-VLM: Efficient Video Anomaly Detection through](http://arxiv.org/abs/2610.31478v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于完成识别或分类任务并评估模型表现。 | Khaled Waleed Dawoud, Muhammad Zaigham Zaheer+ | 6.0 |
 | 🔥 | [WA-JEPA: Rethinking the Video JEPA Paradigm for Wo](http://arxiv.org/abs/2608.20974v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Xinlin Wang, Yujiao Xiang+ | 5.8 |
 | 🔥 | [Thinking Beyond Videos: Unifying Video Reasoning a](http://arxiv.org/abs/2608.23329v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Wenqi Liu, Shijie Ma+ | 5.8 |
@@ -117,9 +118,8 @@
 | 🔥 | [Beyond the Timeline: Augmenting Long-Video Memory ](http://arxiv.org/abs/2609.38155v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Hui Ren, Lei Fan+ | 5.7 |
 | 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 🔥 | [GROVE: Growing and Reasoning over Temporally Strat](http://arxiv.org/abs/2608.02392v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Sitong Gong, Caixin Kang+ | 5.5 |
-| 🔥 | [Video-DeepResearch: Towards the Next-Generation Mu](http://arxiv.org/abs/2608.03979v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Zhen Fang, Yu Zeng+ | 5.5 |
 
-*仅展示前 12 篇，完整 1416 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
+*仅展示前 12 篇，完整 1430 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
 
 </details>
 
@@ -234,7 +234,7 @@
 </details>
 
 <details>
-<summary>📅 2020 年 (41 篇)</summary>
+<summary>📅 2020 年 (42 篇)</summary>
 
 | 标签 | 标题 | 摘要 | 作者 | 分数 |
 |------|------|------|------|------|
@@ -251,7 +251,7 @@
 | 🔥 | [Res3ATN -- Deep 3D Residual Attention Network for ](http://arxiv.org/abs/2001.01083v1) | 本文聚焦视频时空表征学习，采用三维卷积网络，主要用于完成识别或分类任务并评估模型表现。 | Naina Dhingra, Andreas Kunz | 4.6 |
 | 🔥 | [Toward Accurate Person-level Action Recognition in](http://arxiv.org/abs/2010.08365v1) | 本文聚焦视频动作识别，采用深度时空特征建模，主要用于完成识别或分类任务并评估模型表现。 | Li Yuan, Yichen Zhou+ | 4.4 |
 
-*仅展示前 12 篇，完整 41 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
+*仅展示前 12 篇，完整 42 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
 
 </details>
 

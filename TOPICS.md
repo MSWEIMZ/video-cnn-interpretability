@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-14 15:29
+> 共 8 个主题 | 最后更新: 2026-12-15 20:09
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1609 | 818 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 452 | 219 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 425 | 195 | Vision Transformer / Video Transformer 的可解释性 |
+| 时序解释 | 1621 | 827 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 456 | 223 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 428 | 198 | Vision Transformer / Video Transformer 的可解释性 |
 | 动作识别可解释性 | 321 | 175 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 224 | 99 | 注意力机制分析与梯度归因方法 |
+| 注意力与归因 | 226 | 100 | 注意力机制分析与梯度归因方法 |
 | 鲁棒性与对抗 | 142 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
-| 3D CNN 解释 | 131 | 65 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
+| 3D CNN 解释 | 132 | 66 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 114 | 49 | 视频/空间显著性检测与可视化 |
-| 未分类 | 132 | - | - |
+| 未分类 | 134 | - | - |
 
 ---
 
@@ -26,6 +26,7 @@
 |------|------|------|------|
 | 🔥 | [Interpretable Spatio-temporal Attention for Video Action Rec](http://arxiv.org/abs/1810.04511v2) | 2018 | 7.4 |
 | 🔥 | [Spatiotemporal Dilated Convolution with Uncertain Matching f](http://arxiv.org/abs/2101.12439v1) | 2021 | 6.3 |
+| 🔥 | [ScaleMore: Scaling Object Motion Representations for Robotic](http://arxiv.org/abs/2612.22658v1) | 2026 | 6.1 |
 | 🔥 | [MoG-VLM: Efficient Video Anomaly Detection through Motion-Gu](http://arxiv.org/abs/2610.31478v1) | 2026 | 6.0 |
 | 🔥 | [WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action](http://arxiv.org/abs/2608.20974v1) | 2026 | 5.8 |
 | 🔥 | [Thinking Beyond Videos: Unifying Video Reasoning and Deep Re](http://arxiv.org/abs/2608.23329v1) | 2026 | 5.8 |
@@ -38,9 +39,8 @@
 | 🔥 | [Beyond the Timeline: Augmenting Long-Video Memory with Groun](http://arxiv.org/abs/2609.38155v1) | 2026 | 5.7 |
 | 🔥 | [Hierarchical Spatiotemporal Feature Fusion Network For Video](https://www.semanticscholar.org/paper/dace1a1869929071f20269cb375ebd5c25b74b7c) | 2023 | 5.7 |
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
-| 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 
-*... 共 1609 篇，仅显示前 15 篇*
+*... 共 1621 篇，仅显示前 15 篇*
 
 ---
 
@@ -51,6 +51,7 @@
 | 标签 | 标题 | 年份 | 分数 |
 |------|------|------|------|
 | 🔥 | [Spatiotemporal Dilated Convolution with Uncertain Matching f](http://arxiv.org/abs/2101.12439v1) | 2021 | 6.3 |
+| 🔥 | [ScaleMore: Scaling Object Motion Representations for Robotic](http://arxiv.org/abs/2612.22658v1) | 2026 | 6.1 |
 | 🔥 | [WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action](http://arxiv.org/abs/2608.20974v1) | 2026 | 5.8 |
 | 🔥 | [MyoMechanix: Biomechanically-Grounded Compositional Skilled ](http://arxiv.org/abs/2608.26094v1) | 2026 | 5.8 |
 | 🔥 | [Deep Analysis of CNN-based Spatio-temporal Representations f](http://arxiv.org/abs/2010.11757v4) | 2020 | 5.8 |
@@ -64,9 +65,8 @@
 | 🔥 | [Program2Video: Visual Programs as a Unified Vocabulary for C](http://arxiv.org/abs/2612.13678v1) | 2026 | 5.5 |
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 2026 | 5.4 |
-| 🔥 | [TSPFN: A Temporal Tabular Foundation Model for Physiological](http://arxiv.org/abs/2608.31013v1) | 2026 | 5.4 |
 
-*... 共 452 篇，仅显示前 15 篇*
+*... 共 456 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [VRT: A Video Restoration Transformer](http://arxiv.org/abs/2201.12288v2) | 2022 | 5.5 |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 2026 | 5.4 |
 
-*... 共 425 篇，仅显示前 15 篇*
+*... 共 428 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [IVEX-WA and IVEX-MetaStack Ensemble Models: A Transfer Learn](https://www.semanticscholar.org/paper/95b40a68c7bc69ad435a644ae21803289f429352) | 2026 | 5.0 |
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 
-*... 共 224 篇，仅显示前 15 篇*
+*... 共 226 篇，仅显示前 15 篇*
 
 ---
 
@@ -196,7 +196,7 @@
 | 🔥 | [A Closer Look at Spatiotemporal Convolutions for Action Reco](https://arxiv.org/abs/1711.11248) | 2017 | 5.1 |
 | 🔥 | [3D Convolutional with Attention for Action Recognition](http://arxiv.org/abs/2206.02203v1) | 2022 | 5.0 |
 
-*... 共 131 篇，仅显示前 15 篇*
+*... 共 132 篇，仅显示前 15 篇*
 
 ---
 
