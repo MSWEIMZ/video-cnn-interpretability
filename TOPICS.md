@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-15 20:09
+> 共 8 个主题 | 最后更新: 2026-12-16 12:15
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1621 | 827 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 456 | 223 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 428 | 198 | Vision Transformer / Video Transformer 的可解释性 |
-| 动作识别可解释性 | 321 | 175 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 226 | 100 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 142 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 时序解释 | 1635 | 833 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 458 | 224 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 433 | 201 | Vision Transformer / Video Transformer 的可解释性 |
+| 动作识别可解释性 | 322 | 176 | 视频动作识别 / 分类任务的可解释性研究 |
+| 注意力与归因 | 227 | 100 | 注意力机制分析与梯度归因方法 |
+| 鲁棒性与对抗 | 143 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 132 | 66 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 114 | 49 | 视频/空间显著性检测与可视化 |
-| 未分类 | 134 | - | - |
+| 未分类 | 135 | - | - |
 
 ---
 
@@ -40,7 +40,7 @@
 | 🔥 | [Hierarchical Spatiotemporal Feature Fusion Network For Video](https://www.semanticscholar.org/paper/dace1a1869929071f20269cb375ebd5c25b74b7c) | 2023 | 5.7 |
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 
-*... 共 1621 篇，仅显示前 15 篇*
+*... 共 1635 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
 | 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 2026 | 5.4 |
 
-*... 共 456 篇，仅显示前 15 篇*
+*... 共 458 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [VRT: A Video Restoration Transformer](http://arxiv.org/abs/2201.12288v2) | 2022 | 5.5 |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 2026 | 5.4 |
 
-*... 共 428 篇，仅显示前 15 篇*
+*... 共 433 篇，仅显示前 15 篇*
 
 ---
 
@@ -118,7 +118,7 @@
 | 🔥 | [Deep Neural Networks in Video Human Action Recognition: A Re](http://arxiv.org/abs/2305.15692v1) | 2023 | 5.5 |
 | 🔥 | [Large-scale Robustness Analysis of Video Action Recognition ](http://arxiv.org/abs/2207.01398v2) | 2022 | 5.5 |
 
-*... 共 321 篇，仅显示前 15 篇*
+*... 共 322 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [IVEX-WA and IVEX-MetaStack Ensemble Models: A Transfer Learn](https://www.semanticscholar.org/paper/95b40a68c7bc69ad435a644ae21803289f429352) | 2026 | 5.0 |
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 
-*... 共 226 篇，仅显示前 15 篇*
+*... 共 227 篇，仅显示前 15 篇*
 
 ---
 
@@ -170,7 +170,7 @@
 | 🔥 | [On the Robustness of Temporal Vision-Language Models for Sur](http://arxiv.org/abs/2608.14262v1) | 2026 | 4.9 |
 | 🔥 | [IntentQA: Intent Question Answering in Videos by Cognitive C](http://arxiv.org/abs/2608.23330v1) | 2026 | 4.9 |
 
-*... 共 142 篇，仅显示前 15 篇*
+*... 共 143 篇，仅显示前 15 篇*
 
 ---
 

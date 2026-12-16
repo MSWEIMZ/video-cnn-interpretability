@@ -4,12 +4,12 @@
 <p align="center"><em>视频深度学习与可解释性论文自动搜集系统</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-1929-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-947-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-982-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1601-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-1945-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-955-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-990-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1617-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-323-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-15-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-16-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | 指标 | 数量 |
 |------|------|
-| 📚 论文总数 | **1929** |
-| 🔥 核心论文 | **947** |
-| 📎 高相关论文 | **982** |
-| 🆕 本月新增 | **168** |
-| 📡 arXiv | 1601 |
+| 📚 论文总数 | **1945** |
+| 🔥 核心论文 | **955** |
+| 📎 高相关论文 | **990** |
+| 🆕 本月新增 | **184** |
+| 📡 arXiv | 1617 |
 | 🔬 Semantic Scholar | 323 |
 | 🔗 CrossRef 增强 | 24 |
 | ✍️ 手工整理 | 5 |
-| ⏰ 最后更新 | 2026-12-15 20:09:55 |
+| ⏰ 最后更新 | 2026-12-16 12:15:24 |
 
 ## 🏆 高影响力论文 Top 5
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 年 (1430 篇)</summary>
+<summary>📅 2026 年 (1446 篇)</summary>
 
 | 标签 | 标题 | 摘要 | 作者 | 分数 |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 🔥 | [GROVE: Growing and Reasoning over Temporally Strat](http://arxiv.org/abs/2608.02392v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Sitong Gong, Caixin Kang+ | 5.5 |
 
-*仅展示前 12 篇，完整 1430 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
+*仅展示前 12 篇，完整 1446 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
 
 </details>
 
