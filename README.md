@@ -4,12 +4,12 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-1945-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-955-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-990-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1617-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-1963-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-964-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-999-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1635-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-323-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-16-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-17-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **1945** |
-| 🔥 Core Papers | **955** |
-| 📎 Strongly Related | **990** |
-| 🆕 New This Month | **184** |
-| 📡 arXiv | 1617 |
+| 📚 Total Papers | **1963** |
+| 🔥 Core Papers | **964** |
+| 📎 Strongly Related | **999** |
+| 🆕 New This Month | **202** |
+| 📡 arXiv | 1635 |
 | 🔬 Semantic Scholar | 323 |
 | 🔗 CrossRef Enriched | 24 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-16 12:15:24 |
+| ⏰ Last Updated | 2026-12-17 07:06:20 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1446 papers)</summary>
+<summary>📅 2026 (1464 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answer | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 🔥 | [GROVE: Growing and Reasoning over Temporally Strat](http://arxiv.org/abs/2608.02392v1) | A wearable assistant should both answer questions about its visual his | Sitong Gong, Caixin Kang+ | 5.5 |
 
-*Showing 12 of 1446 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1464 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 
