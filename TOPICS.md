@@ -1,19 +1,19 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-17 07:06
+> 共 8 个主题 | 最后更新: 2026-12-18 06:26
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1650 | 841 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 461 | 225 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 436 | 202 | Vision Transformer / Video Transformer 的可解释性 |
-| 动作识别可解释性 | 323 | 177 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 230 | 101 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 143 | 56 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 时序解释 | 1670 | 849 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 463 | 225 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 442 | 201 | Vision Transformer / Video Transformer 的可解释性 |
+| 动作识别可解释性 | 323 | 176 | 视频动作识别 / 分类任务的可解释性研究 |
+| 注意力与归因 | 231 | 102 | 注意力机制分析与梯度归因方法 |
+| 鲁棒性与对抗 | 147 | 58 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 132 | 66 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
-| 视频显著性 | 115 | 50 | 视频/空间显著性检测与可视化 |
+| 视频显著性 | 116 | 49 | 视频/空间显著性检测与可视化 |
 | 未分类 | 137 | - | - |
 
 ---
@@ -40,7 +40,7 @@
 | 🔥 | [Hierarchical Spatiotemporal Feature Fusion Network For Video](https://www.semanticscholar.org/paper/dace1a1869929071f20269cb375ebd5c25b74b7c) | 2023 | 5.7 |
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 
-*... 共 1650 篇，仅显示前 15 篇*
+*... 共 1670 篇，仅显示前 15 篇*
 
 ---
 
@@ -55,6 +55,7 @@
 | 🔥 | [WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action](http://arxiv.org/abs/2608.20974v1) | 2026 | 5.8 |
 | 🔥 | [MyoMechanix: Biomechanically-Grounded Compositional Skilled ](http://arxiv.org/abs/2608.26094v1) | 2026 | 5.8 |
 | 🔥 | [Deep Analysis of CNN-based Spatio-temporal Representations f](http://arxiv.org/abs/2010.11757v4) | 2020 | 5.8 |
+| 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | 2026 | 5.7 |
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for Video Rec](http://arxiv.org/abs/2110.14381v3) | 2021 | 5.7 |
 | 🔥 | [X-LMC: Cross-View Spatiotemporal Collateral Circulation Scor](http://arxiv.org/abs/2608.18986v1) | 2026 | 5.5 |
@@ -64,9 +65,8 @@
 | 🔥 | [TEMPURA: TEMPoral Understanding via Rerouting of Activations](http://arxiv.org/abs/2612.11552v1) | 2026 | 5.5 |
 | 🔥 | [Program2Video: Visual Programs as a Unified Vocabulary for C](http://arxiv.org/abs/2612.13678v1) | 2026 | 5.5 |
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
-| 🔥 | [Visual Representation Matters: Exploiting Temporal Differenc](http://arxiv.org/abs/2608.04902v1) | 2026 | 5.4 |
 
-*... 共 461 篇，仅显示前 15 篇*
+*... 共 463 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [VRT: A Video Restoration Transformer](http://arxiv.org/abs/2201.12288v2) | 2022 | 5.5 |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 2026 | 5.4 |
 
-*... 共 436 篇，仅显示前 15 篇*
+*... 共 442 篇，仅显示前 15 篇*
 
 ---
 
@@ -135,7 +135,6 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 | 🔥 | [LeVJEPA: Efficient & Scalable Video Pretraining without the ](http://arxiv.org/abs/2608.27395v1) | 2026 | 5.5 |
 | 🔥 | [A Hybrid 3D CNNs Transformer Architecture for Video-Based Hu](https://www.semanticscholar.org/paper/e6b804076db44eb636ebe9d8ec47bcd3aa31a067) | 2025 | 5.4 |
-| 🔥 | [Revisiting Video Saliency Prediction in the Deep Learning Er](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | 2021 | 5.3 |
 | 🔥 | [Revisiting Video Saliency: A Large-scale Benchmark and a New](http://arxiv.org/abs/1801.07424v3) | 2018 | 5.3 |
 | 🔥 | [HOPE: Hand-Object Pressure Estimation from Monocular Videos](http://arxiv.org/abs/2608.06192v1) | 2026 | 5.2 |
 | 🔥 | [Generative Video Anonymization: Whole-Body Identity Suppress](http://arxiv.org/abs/2611.37582v1) | 2026 | 5.2 |
@@ -143,8 +142,9 @@
 | 🔥 | [RANP: Resource Aware Neuron Pruning at Initialization for 3D](http://arxiv.org/abs/2010.02488v3) | 2020 | 5.2 |
 | 🔥 | [IVEX-WA and IVEX-MetaStack Ensemble Models: A Transfer Learn](https://www.semanticscholar.org/paper/95b40a68c7bc69ad435a644ae21803289f429352) | 2026 | 5.0 |
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
+| 🔥 | [Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision](http://arxiv.org/abs/2607.15890v1) | 2026 | 5.0 |
 
-*... 共 230 篇，仅显示前 15 篇*
+*... 共 231 篇，仅显示前 15 篇*
 
 ---
 
@@ -154,6 +154,7 @@
 
 | 标签 | 标题 | 年份 | 分数 |
 |------|------|------|------|
+| 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | 2026 | 5.7 |
 | 🔥 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | 2026 | 5.5 |
 | 🔥 | [QuantWM: Temporally Consistent 2-Bit KV Cache Quantization f](http://arxiv.org/abs/2609.26425v1) | 2026 | 5.5 |
 | 🔥 | [Large-scale Robustness Analysis of Video Action Recognition ](http://arxiv.org/abs/2207.01398v2) | 2022 | 5.5 |
@@ -164,13 +165,12 @@
 | 🔥 | [WOVEN: Weaving Visual World Modeling into Multimodal LLMs](http://arxiv.org/abs/2610.12417v1) | 2026 | 5.2 |
 | 🔥 | [Neurons++: A Unified Visual-Stream Framework for Image and V](http://arxiv.org/abs/2610.13763v1) | 2026 | 5.2 |
 | 🔥 | [Generative Video Anonymization: Whole-Body Identity Suppress](http://arxiv.org/abs/2611.37582v1) | 2026 | 5.2 |
+| 🔥 | [WorldAtlas: A Unified Large-Scale Benchmark for World Genera](http://arxiv.org/abs/2612.29238v1) | 2026 | 5.0 |
 | 🔥 | [Video deepfake detection using a hybrid CNN-LSTM-Transformer](https://www.semanticscholar.org/paper/e17c9359b8cbf6f327523694fcf4019a65134a09) | 2025 | 5.0 |
 | 🔥 | [Token Shift Transformer for Video Classification](https://arxiv.org/abs/2108.02432) | 2021 | 5.0 |
 | 🔥 | [Can We Defend Against AI-Generated Video Attacks on Real-Wor](http://arxiv.org/abs/2608.14391v1) | 2026 | 4.9 |
-| 🔥 | [On the Robustness of Temporal Vision-Language Models for Sur](http://arxiv.org/abs/2608.14262v1) | 2026 | 4.9 |
-| 🔥 | [IntentQA: Intent Question Answering in Videos by Cognitive C](http://arxiv.org/abs/2608.23330v1) | 2026 | 4.9 |
 
-*... 共 143 篇，仅显示前 15 篇*
+*... 共 147 篇，仅显示前 15 篇*
 
 ---
 
@@ -211,7 +211,6 @@
 | 🔥 | [Unified Image and Video Saliency Modeling](http://arxiv.org/abs/2003.05477v3) | 2020 | 5.7 |
 | 🔥 | [Is Space-Time Attention All You Need for Video Understanding](https://arxiv.org/abs/2102.05095) | 2021 | 5.6 |
 | 🔥 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | 2026 | 5.5 |
-| 🔥 | [Revisiting Video Saliency Prediction in the Deep Learning Er](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | 2021 | 5.3 |
 | 🔥 | [Revisiting Video Saliency: A Large-scale Benchmark and a New](http://arxiv.org/abs/1801.07424v3) | 2018 | 5.3 |
 | 🔥 | [EchoCache: Energy-Guided Cross-Modal Caching for Efficient A](http://arxiv.org/abs/2608.02474v1) | 2026 | 5.2 |
 | 🔥 | [Audio-visual Saliency for Omnidirectional Videos](http://arxiv.org/abs/2311.05190v1) | 2023 | 5.2 |
@@ -221,5 +220,6 @@
 | 🔥 | [Predicting Video Saliency with Object-to-Motion CNN and Two-](http://arxiv.org/abs/1709.06316v3) | 2017 | 5.0 |
 | 🔥 | [No-Reference Video Quality Assessment Using Multi-Pooled, Sa](https://www.semanticscholar.org/paper/0d15b4ca86a7b7a8f26c4957a8f7b86b4e5fc3e6) | 2022 | 4.8 |
 | 🔥 | [Graph-Theoretic Spatiotemporal Context Modeling for Video Sa](http://arxiv.org/abs/1707.07815v1) | 2017 | 4.8 |
+| 🔥 | [InstructMixup: Instruction-Guided Salient Patch Editing for ](http://arxiv.org/abs/2607.19324v1) | 2026 | 4.7 |
 
-*... 共 115 篇，仅显示前 15 篇*
+*... 共 116 篇，仅显示前 15 篇*

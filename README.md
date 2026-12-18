@@ -4,12 +4,12 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-1963-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-964-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-999-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1635-critical" alt="arXiv" />
-  <img src="https://img.shields.io/badge/Semantic_Scholar-323-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-17-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/papers-1984-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-973-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1011-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1654-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-18-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **1963** |
-| 🔥 Core Papers | **964** |
-| 📎 Strongly Related | **999** |
-| 🆕 New This Month | **202** |
-| 📡 arXiv | 1635 |
-| 🔬 Semantic Scholar | 323 |
-| 🔗 CrossRef Enriched | 24 |
+| 📚 Total Papers | **1984** |
+| 🔥 Core Papers | **973** |
+| 📎 Strongly Related | **1011** |
+| 🆕 New This Month | **221** |
+| 📡 arXiv | 1654 |
+| 🔬 Semantic Scholar | 325 |
+| 🔗 CrossRef Enriched | 25 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-17 07:06:20 |
+| ⏰ Last Updated | 2026-12-18 06:26:45 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -73,6 +73,7 @@
 | 2026 | [Addressable Memory for Video World Models](http://arxiv.org/abs/2608.07408v1) | We study visual persistence in interactive video world models. These models rely | Xindi Wu, Sven Elflein+ | 5.7 |
 | 2026 | [MoTE: Mixture of Task Experts for Multi-Task Video Understan](http://arxiv.org/abs/2608.24763v1) | Procedural video-language models must solve heterogeneous tasks from the same vi | Muhammad Asad Ali, Umar Khan+ | 5.7 |
 | 2026 | [Beyond the Timeline: Augmenting Long-Video Memory with Groun](http://arxiv.org/abs/2609.38155v1) | Answering questions about long videos often requires connecting events involving | Hui Ren, Lei Fan+ | 5.7 |
+| 2026 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, typically b | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 2026 | [Searching Videos as Trees: Self-Correcting Agents for Ground](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answering a ques | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 2026 | [GROVE: Growing and Reasoning over Temporally Stratified Memo](http://arxiv.org/abs/2608.02392v1) | A wearable assistant should both answer questions about its visual history and r | Sitong Gong, Caixin Kang+ | 5.5 |
 | 2026 | [Video-DeepResearch: Towards the Next-Generation Multimodal D](http://arxiv.org/abs/2608.03979v1) | We introduce Video-DeepResearch (Video-DR), extending multimodal agents from sta | Zhen Fang, Yu Zeng+ | 5.5 |
@@ -82,7 +83,6 @@
 | 2026 | [LeVJEPA: Efficient & Scalable Video Pretraining without the ](http://arxiv.org/abs/2608.27395v1) | Video carries the temporal structure of the physical world, yet learning represe | Lukas Kuhn, Lucas Maes+ | 5.5 |
 | 2026 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | Palm-vein biometrics are increasingly used for secure, contactless authenticatio | Xiaofeng Yan, Kechen Liu+ | 5.5 |
 | 2026 | [MARS: What Retrieval Signals Are Hidden in Multimodal Large ](http://arxiv.org/abs/2609.02565v1) | Text-video retrieval requires representations that can distinguish videos with s | Uicheol Jung, Juyoung Hong+ | 5.5 |
-| 2026 | [Video-HolmesV2: Can MLLMs Reason with Spatio-Temporal Audio-](http://arxiv.org/abs/2609.17248v1) | Multimodal Large Language Models have demonstrated impressive video understandin | Zhaoyang Wei, Zipeng Wang+ | 5.5 |
 
 ## 📎 Strongly Related Papers
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1464 papers)</summary>
+<summary>📅 2026 (1485 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -116,10 +116,10 @@
 | 🔥 | [Addressable Memory for Video World Models](http://arxiv.org/abs/2608.07408v1) | We study visual persistence in interactive video world models. These m | Xindi Wu, Sven Elflein+ | 5.7 |
 | 🔥 | [MoTE: Mixture of Task Experts for Multi-Task Video](http://arxiv.org/abs/2608.24763v1) | Procedural video-language models must solve heterogeneous tasks from t | Muhammad Asad Ali, Umar Khan+ | 5.7 |
 | 🔥 | [Beyond the Timeline: Augmenting Long-Video Memory ](http://arxiv.org/abs/2609.38155v1) | Answering questions about long videos often requires connecting events | Hui Ren, Lei Fan+ | 5.7 |
+| 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, t | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answer | Ce Zhang, Ziyang Wang+ | 5.5 |
-| 🔥 | [GROVE: Growing and Reasoning over Temporally Strat](http://arxiv.org/abs/2608.02392v1) | A wearable assistant should both answer questions about its visual his | Sitong Gong, Caixin Kang+ | 5.5 |
 
-*Showing 12 of 1464 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1485 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 
@@ -220,13 +220,13 @@
 | 🔥 | [Action Transformer: A Self-Attention Model for Sho](http://arxiv.org/abs/2107.00606v6) | Deep neural networks based purely on attention have been successful ac | Vittorio Mazzia, Simone Angarano+ | 5.7 |
 | 🔥 | [Temporal-attentive Covariance Pooling Networks for](http://arxiv.org/abs/2110.14381v3) | For video recognition task, a global representation summarizing the wh | Zilin Gao, Qilong Wang+ | 5.7 |
 | 🔥 | [Is Space-Time Attention All You Need for Video Und](https://arxiv.org/abs/2102.05095) | We present a convolution-free approach to video classification built e | Gedas Bertasius, Heng Wang+ | 5.6 |
-| 🔥 | [Revisiting Video Saliency Prediction in the Deep L](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | Predicting where people look in static scenes, a. k. a visual saliency | Wen-Guan Wang, Jian-Bing Shen+ | 5.3 |
 | 🔥 | [TAda! Temporally-Adaptive Convolutions for Video U](http://arxiv.org/abs/2110.06178v4) | Spatial convolutions are widely used in numerous deep video models. It | Ziyuan Huang, Shiwei Zhang+ | 5.2 |
 | 🔥 | [Efficient Action Recognition with Introducing R(2+](https://www.semanticscholar.org/paper/3baee2afb894b99d52b24a3ccd45788036fd07c9) | The mainstream methods in video action recognition includes 3D convolu | Hao Jin, Jianming Yang+ | 5.2 |
 | 🔥 | [Token Shift Transformer for Video Classification](https://arxiv.org/abs/2108.02432) | Transformer achieves remarkable successes in understanding 1 and 2-dim | Hao Zhang, Y. Hao+ | 5.0 |
 | 🔥 | [Improved CNN-based Learning of Interpolation Filte](http://arxiv.org/abs/2106.08936v1) | The versatility of recent machine learning approaches makes them ideal | Luka Murn, Saverio Blasi+ | 4.9 |
 | 🔥 | [SAIC_Cambridge-HuPBA-FBK Submission to the EPIC-Ki](http://arxiv.org/abs/2110.02902v1) | This report presents the technical details of our submission to the EP | Swathikiran Sudhakaran, Adrian Bulat+ | 4.7 |
 | 🔥 | ["Knights": First Place Submission for VIPriors21 A](http://arxiv.org/abs/2110.07758v1) | This technical report presents our approach "Knights" to solve the act | Ishan Dave, Naman Biyani+ | 4.4 |
+| 🔥 | [Revisiting Video Saliency Prediction in the Deep L](https://www.semanticscholar.org/paper/124fd51a1d09fdfa340414c9719f797133507583) | Predicting where people look in static scenes, a. k. a visual saliency | Wen-Guan Wang, Jian-Bing Shen+ | 4.3 |
 | 🔥 | [Recent Advances in Video Action Recognition with 3](https://www.semanticscholar.org/paper/662288676e52adf90909b6e1ebce4192570a35da) | SUMMARY The performance of video action recognition has improved signi | Kensho Hara | 4.3 |
 
 *Showing 12 of 49 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
@@ -331,7 +331,7 @@
 | 📎 | [Deep Learning for Saliency Prediction in Natural V](http://arxiv.org/abs/1604.08010v1) | The purpose of this paper is the detection of salient areas in natural | Souad Chaabouni, Jenny Benois-Pineau+ | 3.4 |
 | 📎 | [Grad-CAM: Visual Explanations from Deep Networks v](https://arxiv.org/abs/1610.02391) | We propose a technique for producing ‘visual explanations’ for decisio | Ramprasaath R. Selvaraju, Abhishek Das+ | 3.3 |
 | 📎 | [A Deep Learning Approach for Joint Video Frame and](http://arxiv.org/abs/1611.07078v2) | Reinforcement learning is concerned with identifying reward-maximizing | Felix Leibfried, Nate Kushman+ | 2.6 |
-| 📎 | [Transfer learning with deep networks for saliency ](https://www.semanticscholar.org/paper/9f5c5b5be74b6ce35f51722b40cdf94ef4cc7bab) | Transfer learning with deep networks for saliency prediction in natura | S. Chaabouni, J. Benois-Pineau+ | 2.6 |
+| 📎 | [Transfer learning with deep networks for saliency ](https://www.semanticscholar.org/paper/9f5c5b5be74b6ce35f51722b40cdf94ef4cc7bab) | Transfer learning with deep networks for saliency prediction in natura | Souad Chaabouni, J. Benois-Pineau+ | 2.6 |
 
 </details>
 
