@@ -1,16 +1,16 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-21 07:08
+> 共 8 个主题 | 最后更新: 2026-12-22 07:30
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1684 | 855 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 469 | 227 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 446 | 203 | Vision Transformer / Video Transformer 的可解释性 |
+| 时序解释 | 1697 | 862 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 478 | 232 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 449 | 204 | Vision Transformer / Video Transformer 的可解释性 |
 | 动作识别可解释性 | 324 | 177 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 235 | 103 | 注意力机制分析与梯度归因方法 |
+| 注意力与归因 | 239 | 106 | 注意力机制分析与梯度归因方法 |
 | 鲁棒性与对抗 | 149 | 59 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 132 | 66 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 116 | 49 | 视频/空间显著性检测与可视化 |
@@ -40,7 +40,7 @@
 | 🔥 | [Hierarchical Spatiotemporal Feature Fusion Network For Video](https://www.semanticscholar.org/paper/dace1a1869929071f20269cb375ebd5c25b74b7c) | 2023 | 5.7 |
 | 🔥 | [Action Transformer: A Self-Attention Model for Short-Time Po](http://arxiv.org/abs/2107.00606v6) | 2021 | 5.7 |
 
-*... 共 1684 篇，仅显示前 15 篇*
+*... 共 1697 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Program2Video: Visual Programs as a Unified Vocabulary for C](http://arxiv.org/abs/2612.13678v1) | 2026 | 5.5 |
 | 🔥 | [Video-FocalNets: Spatio-Temporal Focal Modulation for Video ](http://arxiv.org/abs/2307.06947v4) | 2023 | 5.5 |
 
-*... 共 469 篇，仅显示前 15 篇*
+*... 共 478 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [VRT: A Video Restoration Transformer](http://arxiv.org/abs/2201.12288v2) | 2022 | 5.5 |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 2026 | 5.4 |
 
-*... 共 446 篇，仅显示前 15 篇*
+*... 共 449 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 | 🔥 | [Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision](http://arxiv.org/abs/2607.15890v1) | 2026 | 5.0 |
 
-*... 共 235 篇，仅显示前 15 篇*
+*... 共 239 篇，仅显示前 15 篇*
 
 ---
 
