@@ -4,12 +4,12 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-2018-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-988-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-1030-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1688-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-2033-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-998-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1035-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1703-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-22-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-23-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **2018** |
-| 🔥 Core Papers | **988** |
-| 📎 Strongly Related | **1030** |
-| 🆕 New This Month | **255** |
-| 📡 arXiv | 1688 |
+| 📚 Total Papers | **2033** |
+| 🔥 Core Papers | **998** |
+| 📎 Strongly Related | **1035** |
+| 🆕 New This Month | **270** |
+| 📡 arXiv | 1703 |
 | 🔬 Semantic Scholar | 325 |
-| 🔗 CrossRef Enriched | 27 |
+| 🔗 CrossRef Enriched | 28 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-22 07:30:25 |
+| ⏰ Last Updated | 2026-12-23 07:03:49 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1519 papers)</summary>
+<summary>📅 2026 (1534 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, t | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answer | Ce Zhang, Ziyang Wang+ | 5.5 |
 
-*Showing 12 of 1519 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1534 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 
