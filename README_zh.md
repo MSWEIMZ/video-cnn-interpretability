@@ -4,12 +4,12 @@
 <p align="center"><em>视频深度学习与可解释性论文自动搜集系统</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-2047-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-1002-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-1045-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1717-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-2070-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-1017-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1053-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1740-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-24-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-25-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | 指标 | 数量 |
 |------|------|
-| 📚 论文总数 | **2047** |
-| 🔥 核心论文 | **1002** |
-| 📎 高相关论文 | **1045** |
-| 🆕 本月新增 | **284** |
-| 📡 arXiv | 1717 |
+| 📚 论文总数 | **2070** |
+| 🔥 核心论文 | **1017** |
+| 📎 高相关论文 | **1053** |
+| 🆕 本月新增 | **307** |
+| 📡 arXiv | 1740 |
 | 🔬 Semantic Scholar | 325 |
 | 🔗 CrossRef 增强 | 29 |
 | ✍️ 手工整理 | 5 |
-| ⏰ 最后更新 | 2026-12-24 07:20:17 |
+| ⏰ 最后更新 | 2026-12-25 07:36:26 |
 
 ## 🏆 高影响力论文 Top 5
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 年 (1548 篇)</summary>
+<summary>📅 2026 年 (1571 篇)</summary>
 
 | 标签 | 标题 | 摘要 | 作者 | 分数 |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ce Zhang, Ziyang Wang+ | 5.5 |
 
-*仅展示前 12 篇，完整 1548 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
+*仅展示前 12 篇，完整 1571 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
 
 </details>
 
