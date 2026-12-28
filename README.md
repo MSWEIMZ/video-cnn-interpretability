@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/strongly_related-1053-yellow" alt="strongly_related" />
   <img src="https://img.shields.io/badge/arXiv-1740-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-27-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-28-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -31,7 +31,7 @@
 | 🔬 Semantic Scholar | 325 |
 | 🔗 CrossRef Enriched | 29 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-27 06:59:43 |
+| ⏰ Last Updated | 2026-12-28 07:56:33 |
 
 ## 🏆 Top 5 Most Influential
 
