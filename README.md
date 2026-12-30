@@ -4,12 +4,12 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-2070-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-1017-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-1053-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1740-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-2089-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-1025-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1064-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1759-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-28-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-30-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **2070** |
-| 🔥 Core Papers | **1017** |
-| 📎 Strongly Related | **1053** |
-| 🆕 New This Month | **307** |
-| 📡 arXiv | 1740 |
+| 📚 Total Papers | **2089** |
+| 🔥 Core Papers | **1025** |
+| 📎 Strongly Related | **1064** |
+| 🆕 New This Month | **326** |
+| 📡 arXiv | 1759 |
 | 🔬 Semantic Scholar | 325 |
 | 🔗 CrossRef Enriched | 29 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-28 07:56:33 |
+| ⏰ Last Updated | 2026-12-30 07:51:17 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -74,6 +74,7 @@
 | 2026 | [MoTE: Mixture of Task Experts for Multi-Task Video Understan](http://arxiv.org/abs/2608.24763v1) | Procedural video-language models must solve heterogeneous tasks from the same vi | Muhammad Asad Ali, Umar Khan+ | 5.7 |
 | 2026 | [Beyond the Timeline: Augmenting Long-Video Memory with Groun](http://arxiv.org/abs/2609.38155v1) | Answering questions about long videos often requires connecting events involving | Hui Ren, Lei Fan+ | 5.7 |
 | 2026 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, typically b | Elie Aljalbout, Moritz Reuss+ | 5.7 |
+| 2026 | [Reading Behavior from Frozen Video Tokens via Structured Slo](http://arxiv.org/abs/2612.46810v1) | How should a supervised readout aggregate frozen video tokens to recognize the s | Yiwen Zhu, Shuo Liu+ | 5.7 |
 | 2026 | [Searching Videos as Trees: Self-Correcting Agents for Ground](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answering a ques | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 2026 | [GROVE: Growing and Reasoning over Temporally Stratified Memo](http://arxiv.org/abs/2608.02392v1) | A wearable assistant should both answer questions about its visual history and r | Sitong Gong, Caixin Kang+ | 5.5 |
 | 2026 | [Video-DeepResearch: Towards the Next-Generation Multimodal D](http://arxiv.org/abs/2608.03979v1) | We introduce Video-DeepResearch (Video-DR), extending multimodal agents from sta | Zhen Fang, Yu Zeng+ | 5.5 |
@@ -82,7 +83,6 @@
 | 2026 | [X-LMC: Cross-View Spatiotemporal Collateral Circulation Scor](http://arxiv.org/abs/2608.18986v1) | Digital subtraction angiography (DSA) is the reference standard for leptomeninge | Maedeh Hafezi Moghadas, Hakim Baazaoui+ | 5.5 |
 | 2026 | [LeVJEPA: Efficient & Scalable Video Pretraining without the ](http://arxiv.org/abs/2608.27395v1) | Video carries the temporal structure of the physical world, yet learning represe | Lukas Kuhn, Lucas Maes+ | 5.5 |
 | 2026 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | Palm-vein biometrics are increasingly used for secure, contactless authenticatio | Xiaofeng Yan, Kechen Liu+ | 5.5 |
-| 2026 | [MARS: What Retrieval Signals Are Hidden in Multimodal Large ](http://arxiv.org/abs/2609.02565v1) | Text-video retrieval requires representations that can distinguish videos with s | Uicheol Jung, Juyoung Hong+ | 5.5 |
 
 ## 📎 Strongly Related Papers
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1571 papers)</summary>
+<summary>📅 2026 (1590 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -117,9 +117,9 @@
 | 🔥 | [MoTE: Mixture of Task Experts for Multi-Task Video](http://arxiv.org/abs/2608.24763v1) | Procedural video-language models must solve heterogeneous tasks from t | Muhammad Asad Ali, Umar Khan+ | 5.7 |
 | 🔥 | [Beyond the Timeline: Augmenting Long-Video Memory ](http://arxiv.org/abs/2609.38155v1) | Answering questions about long videos often requires connecting events | Hui Ren, Lei Fan+ | 5.7 |
 | 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, t | Elie Aljalbout, Moritz Reuss+ | 5.7 |
-| 🔥 | [Searching Videos as Trees: Self-Correcting Agents ](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answer | Ce Zhang, Ziyang Wang+ | 5.5 |
+| 🔥 | [Reading Behavior from Frozen Video Tokens via Stru](http://arxiv.org/abs/2612.46810v1) | How should a supervised readout aggregate frozen video tokens to recog | Yiwen Zhu, Shuo Liu+ | 5.7 |
 
-*Showing 12 of 1571 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1590 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 
