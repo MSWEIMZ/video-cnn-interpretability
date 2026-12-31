@@ -1,6 +1,6 @@
 # 📈 论文趋势报告
 
-> 生成时间: 2026-12-30 07:51:17 | 共 2089 篇论文
+> 生成时间: 2026-12-31 07:52:14 | 共 2106 篇论文
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 季度 | 数量 |
 |------|------|
-| 2026 Q4 | 860 |
+| 2026 Q4 | 877 |
 | 2026 Q3 | 692 |
 | 2026 Q2 | 6 |
 | 2026 Q1 | 32 |
@@ -61,12 +61,12 @@
 
 | 主题 | 数量 |
 |------|------|
-| temporal_explanation | 1759 |
-| network_dissection | 491 |
-| video_transformer | 461 |
+| temporal_explanation | 1773 |
+| network_dissection | 496 |
+| video_transformer | 463 |
 | action_recognition_interpretability | 327 |
-| attention_attribution | 246 |
-| robustness_adversarial | 151 |
+| attention_attribution | 250 |
+| robustness_adversarial | 152 |
 | 3d_cnn_explanation | 132 |
 | video_saliency | 117 |
 
@@ -76,16 +76,16 @@
 
 | 方法类型 | 数量 |
 |------|------|
-| benchmark | 1396 |
-| generative | 943 |
-| attention-based | 563 |
-| visualization | 411 |
-| perturbation-based | 308 |
-| other | 157 |
-| concept-based | 131 |
-| gradient-based | 102 |
+| benchmark | 1405 |
+| generative | 951 |
+| attention-based | 567 |
+| visualization | 416 |
+| perturbation-based | 312 |
+| other | 159 |
+| concept-based | 133 |
+| gradient-based | 106 |
 | probing | 82 |
-| decomposition | 61 |
+| decomposition | 63 |
 
 ---
 
@@ -93,6 +93,6 @@
 
 | 来源 | 数量 |
 |------|------|
-| arxiv | 1759 |
+| arxiv | 1776 |
 | semantic_scholar | 325 |
 | manual | 5 |

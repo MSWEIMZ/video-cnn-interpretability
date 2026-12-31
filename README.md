@@ -4,12 +4,12 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-2089-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-1025-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-1064-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1759-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-2106-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-1033-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1073-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1776-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-30-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2026-12-31-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **2089** |
-| 🔥 Core Papers | **1025** |
-| 📎 Strongly Related | **1064** |
-| 🆕 New This Month | **326** |
-| 📡 arXiv | 1759 |
+| 📚 Total Papers | **2106** |
+| 🔥 Core Papers | **1033** |
+| 📎 Strongly Related | **1073** |
+| 🆕 New This Month | **343** |
+| 📡 arXiv | 1776 |
 | 🔬 Semantic Scholar | 325 |
 | 🔗 CrossRef Enriched | 29 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-30 07:51:17 |
+| ⏰ Last Updated | 2026-12-31 07:52:14 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1590 papers)</summary>
+<summary>📅 2026 (1607 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, t | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 🔥 | [Reading Behavior from Frozen Video Tokens via Stru](http://arxiv.org/abs/2612.46810v1) | How should a supervised readout aggregate frozen video tokens to recog | Yiwen Zhu, Shuo Liu+ | 5.7 |
 
-*Showing 12 of 1590 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1607 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 
