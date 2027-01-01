@@ -1,20 +1,20 @@
 # 📂 主题视图
 
-> 共 8 个主题 | 最后更新: 2026-12-31 07:52
+> 共 8 个主题 | 最后更新: 2027-01-01 08:02
 
 ## 📊 主题概览
 
 | 主题 | 论文数 | 核心论文 | 说明 |
 |------|--------|----------|------|
-| 时序解释 | 1773 | 903 | 聚焦于视频时序维度的可解释性研究 |
-| 网络解剖 | 496 | 241 | 网络内部单元 / 特征可视化与解剖 |
-| 视频 Transformer 可解释性 | 463 | 212 | Vision Transformer / Video Transformer 的可解释性 |
+| 时序解释 | 1785 | 909 | 聚焦于视频时序维度的可解释性研究 |
+| 网络解剖 | 497 | 242 | 网络内部单元 / 特征可视化与解剖 |
+| 视频 Transformer 可解释性 | 467 | 215 | Vision Transformer / Video Transformer 的可解释性 |
 | 动作识别可解释性 | 327 | 178 | 视频动作识别 / 分类任务的可解释性研究 |
-| 注意力与归因 | 250 | 110 | 注意力机制分析与梯度归因方法 |
-| 鲁棒性与对抗 | 152 | 61 | 视频模型的鲁棒性与对抗攻击/防御 |
+| 注意力与归因 | 251 | 110 | 注意力机制分析与梯度归因方法 |
+| 鲁棒性与对抗 | 153 | 61 | 视频模型的鲁棒性与对抗攻击/防御 |
 | 3D CNN 解释 | 132 | 66 | 3D 卷积网络 / R(2+1)D 等时空卷积模型的可解释性 |
 | 视频显著性 | 117 | 50 | 视频/空间显著性检测与可视化 |
-| 未分类 | 148 | - | - |
+| 未分类 | 149 | - | - |
 
 ---
 
@@ -38,9 +38,9 @@
 | 🔥 | [Addressable Memory for Video World Models](http://arxiv.org/abs/2608.07408v1) | 2026 | 5.7 |
 | 🔥 | [Beyond the Timeline: Augmenting Long-Video Memory with Groun](http://arxiv.org/abs/2609.38155v1) | 2026 | 5.7 |
 | 🔥 | [Reading Behavior from Frozen Video Tokens via Structured Slo](http://arxiv.org/abs/2612.46810v1) | 2026 | 5.7 |
-| 🔥 | [Hierarchical Spatiotemporal Feature Fusion Network For Video](https://www.semanticscholar.org/paper/dace1a1869929071f20269cb375ebd5c25b74b7c) | 2023 | 5.7 |
+| 🔥 | [LaFree World Model: Label-Free Pretraining for Action-Condit](http://arxiv.org/abs/2612.51122v1) | 2026 | 5.7 |
 
-*... 共 1773 篇，仅显示前 15 篇*
+*... 共 1785 篇，仅显示前 15 篇*
 
 ---
 
@@ -66,7 +66,7 @@
 | 🔥 | [Program2Video: Visual Programs as a Unified Vocabulary for C](http://arxiv.org/abs/2612.13678v1) | 2026 | 5.5 |
 | 🔥 | [CompSteer: Controllable Video Compositing via Spatiotemporal](http://arxiv.org/abs/2612.37723v1) | 2026 | 5.5 |
 
-*... 共 496 篇，仅显示前 15 篇*
+*... 共 497 篇，仅显示前 15 篇*
 
 ---
 
@@ -92,7 +92,7 @@
 | 🔥 | [VRT: A Video Restoration Transformer](http://arxiv.org/abs/2201.12288v2) | 2022 | 5.5 |
 | 🔥 | [Post-Training VLMs for Video Mistake Detection](http://arxiv.org/abs/2608.28406v1) | 2026 | 5.4 |
 
-*... 共 463 篇，仅显示前 15 篇*
+*... 共 467 篇，仅显示前 15 篇*
 
 ---
 
@@ -144,7 +144,7 @@
 | 🔥 | [IVEX-WA and IVEX-MetaStack Ensemble Models: A Transfer Learn](https://www.semanticscholar.org/paper/95b40a68c7bc69ad435a644ae21803289f429352) | 2026 | 5.0 |
 | 🔥 | [Hierarchical Denoising For Multi-Step Visual Reasoning](http://arxiv.org/abs/2607.15278v1) | 2026 | 5.0 |
 
-*... 共 250 篇，仅显示前 15 篇*
+*... 共 251 篇，仅显示前 15 篇*
 
 ---
 
@@ -170,7 +170,7 @@
 | 🔥 | [Video deepfake detection using a hybrid CNN-LSTM-Transformer](https://www.semanticscholar.org/paper/e17c9359b8cbf6f327523694fcf4019a65134a09) | 2025 | 5.0 |
 | 🔥 | [Token Shift Transformer for Video Classification](https://arxiv.org/abs/2108.02432) | 2021 | 5.0 |
 
-*... 共 152 篇，仅显示前 15 篇*
+*... 共 153 篇，仅显示前 15 篇*
 
 ---
 

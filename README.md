@@ -4,18 +4,18 @@
 <p align="center"><em>Automated paper curation for video deep learning & explainability research</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-2106-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-1033-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-1073-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1776-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-2120-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-1040-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1080-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1790-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-31-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2027-01-01-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
 ---
 
-**Quick Navigation** · [🏆 Influential](#-top-5-most-influential) · [🔥 Trending](#-latest-trending-2024-2026) · [📄 Core](#-latest-core-papers) · [📎 Strongly Related](#-strongly-related-papers) · [🏷️ Topics](TOPICS.md) · [📈 Trends](TRENDS.md) · [🖥️ Dashboard](dashboard.html) · [📋 Full List](ALL_PAPERS.md)
+**Quick Navigation** · [🏆 Influential](#-top-5-most-influential) · [🔥 Trending](#-latest-trending-2025-2027) · [📄 Core](#-latest-core-papers) · [📎 Strongly Related](#-strongly-related-papers) · [🏷️ Topics](TOPICS.md) · [📈 Trends](TRENDS.md) · [🖥️ Dashboard](dashboard.html) · [📋 Full List](ALL_PAPERS.md)
 
 ---
 
@@ -23,15 +23,15 @@
 
 | Metric | Count |
 |--------|-------|
-| 📚 Total Papers | **2106** |
-| 🔥 Core Papers | **1033** |
-| 📎 Strongly Related | **1073** |
-| 🆕 New This Month | **343** |
-| 📡 arXiv | 1776 |
+| 📚 Total Papers | **2120** |
+| 🔥 Core Papers | **1040** |
+| 📎 Strongly Related | **1080** |
+| 🆕 New This Month | **0** |
+| 📡 arXiv | 1790 |
 | 🔬 Semantic Scholar | 325 |
 | 🔗 CrossRef Enriched | 29 |
 | ✍️ Manual | 5 |
-| ⏰ Last Updated | 2026-12-31 07:52:14 |
+| ⏰ Last Updated | 2027-01-01 08:02:03 |
 
 ## 🏆 Top 5 Most Influential
 
@@ -47,15 +47,15 @@
 
 ---
 
-## 🔥 Latest Trending (2024-2026)
+## 🔥 Latest Trending (2025-2027)
 
 | Year | Title | Summary | Citations | Score |
 |------|------|------|--------|------|
-| 2024 | [VideoMamba: State Space Model for Efficient Video Understand](https://arxiv.org/abs/2403.06977) | Addressing the dual challenges of local redundancy and global dependencies in vi | 598 | 4.7 |
-| 2024 | [LongVU: Spatiotemporal Adaptive Compression for Long Video-L](https://arxiv.org/abs/2410.17434) | Multimodal Large Language Models (MLLMs) have shown promising progress in unders | 354 | 4.7 |
-| 2024 | [Benchmarking Micro-Action Recognition: Dataset, Methods, and](https://arxiv.org/abs/2403.05234) | Micro-action is an imperceptible non-verbal behaviour characterised by low-inten | 138 | 4.0 |
-| 2024 | [Isolated Video-Based Sign Language Recognition Using a Hybri](https://www.semanticscholar.org/paper/fef413d4970c737ebf559fcf39e766910716795b) | Sign language is a complex language that uses hand gestures, body movements, and | 71 | 4.7 |
 | 2025 | [Video deepfake detection using a hybrid CNN-LSTM-Transformer](https://www.semanticscholar.org/paper/e17c9359b8cbf6f327523694fcf4019a65134a09) | The proliferation of deepfake technology poses significant challenges due to its | 61 | 5.0 |
+| 2025 | [StreamForest: Efficient Online Video Understanding with Pers](https://arxiv.org/abs/2509.24871) | Multimodal Large Language Models (MLLMs) have recently achieved remarkable progr | 57 | 4.7 |
+| 2025 | [STORM: Token-Efficient Long Video Understanding for Multimod](https://arxiv.org/abs/2503.04130) | Recent advances in video-based multimodal large language models (Video-LLMs) hav | 49 | 4.7 |
+| 2025 | [Video-CoT: A Comprehensive Dataset for Spatiotemporal Unders](http://arxiv.org/abs/2506.08817v3) | Video content comprehension is essential for various applications, ranging from  | 30 | 5.2 |
+| 2025 | [A Novel Human Action Recognition Model by Grad-CAM Visualiza](https://www.semanticscholar.org/paper/2fcc66044c82994332b86a1b8ee153b7056fc56e) | Human action recognition is essential in many real-world scenarios, such as vide | 19 | 4.4 |
 
 ---
 
@@ -75,6 +75,7 @@
 | 2026 | [Beyond the Timeline: Augmenting Long-Video Memory with Groun](http://arxiv.org/abs/2609.38155v1) | Answering questions about long videos often requires connecting events involving | Hui Ren, Lei Fan+ | 5.7 |
 | 2026 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, typically b | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 2026 | [Reading Behavior from Frozen Video Tokens via Structured Slo](http://arxiv.org/abs/2612.46810v1) | How should a supervised readout aggregate frozen video tokens to recognize the s | Yiwen Zhu, Shuo Liu+ | 5.7 |
+| 2026 | [LaFree World Model: Label-Free Pretraining for Action-Condit](http://arxiv.org/abs/2612.51122v1) | World models that plan from images usually need an action label for every step o | Ciem Cornelissen, Sam Leroux+ | 5.7 |
 | 2026 | [Searching Videos as Trees: Self-Correcting Agents for Ground](http://arxiv.org/abs/2607.16189v1) | Grounded long-video question answering (Grounded LVQA) requires answering a ques | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 2026 | [GROVE: Growing and Reasoning over Temporally Stratified Memo](http://arxiv.org/abs/2608.02392v1) | A wearable assistant should both answer questions about its visual history and r | Sitong Gong, Caixin Kang+ | 5.5 |
 | 2026 | [Video-DeepResearch: Towards the Next-Generation Multimodal D](http://arxiv.org/abs/2608.03979v1) | We introduce Video-DeepResearch (Video-DR), extending multimodal agents from sta | Zhen Fang, Yu Zeng+ | 5.5 |
@@ -82,7 +83,6 @@
 | 2026 | [Towards Expert-level Medical AI for Real-time Video Consulta](http://arxiv.org/abs/2608.09861v1) | Audio-visual interaction is the standard for patient-physician consultations, en | Mahvish Nagda, Jihyeon Lee+ | 5.5 |
 | 2026 | [X-LMC: Cross-View Spatiotemporal Collateral Circulation Scor](http://arxiv.org/abs/2608.18986v1) | Digital subtraction angiography (DSA) is the reference standard for leptomeninge | Maedeh Hafezi Moghadas, Hakim Baazaoui+ | 5.5 |
 | 2026 | [LeVJEPA: Efficient & Scalable Video Pretraining without the ](http://arxiv.org/abs/2608.27395v1) | Video carries the temporal structure of the physical world, yet learning represe | Lukas Kuhn, Lucas Maes+ | 5.5 |
-| 2026 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | Palm-vein biometrics are increasingly used for secure, contactless authenticatio | Xiaofeng Yan, Kechen Liu+ | 5.5 |
 
 ## 📎 Strongly Related Papers
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 (1607 papers)</summary>
+<summary>📅 2026 (1621 papers)</summary>
 
 | Tag | Title | Summary | Author | Score |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | World action models (WAMs) jointly predict future video and actions, t | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 🔥 | [Reading Behavior from Frozen Video Tokens via Stru](http://arxiv.org/abs/2612.46810v1) | How should a supervised readout aggregate frozen video tokens to recog | Yiwen Zhu, Shuo Liu+ | 5.7 |
 
-*Showing 12 of 1607 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
+*Showing 12 of 1621 papers. See [ALL_PAPERS.md](ALL_PAPERS.md) for all entries.*
 
 </details>
 

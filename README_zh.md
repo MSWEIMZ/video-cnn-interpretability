@@ -4,18 +4,18 @@
 <p align="center"><em>视频深度学习与可解释性论文自动搜集系统</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/papers-2106-blue" alt="papers" />
-  <img src="https://img.shields.io/badge/core-1033-green" alt="core" />
-  <img src="https://img.shields.io/badge/strongly_related-1073-yellow" alt="strongly_related" />
-  <img src="https://img.shields.io/badge/arXiv-1776-critical" alt="arXiv" />
+  <img src="https://img.shields.io/badge/papers-2120-blue" alt="papers" />
+  <img src="https://img.shields.io/badge/core-1040-green" alt="core" />
+  <img src="https://img.shields.io/badge/strongly_related-1080-yellow" alt="strongly_related" />
+  <img src="https://img.shields.io/badge/arXiv-1790-critical" alt="arXiv" />
   <img src="https://img.shields.io/badge/Semantic_Scholar-325-blueviolet" alt="Semantic Scholar" />
-  <img src="https://img.shields.io/badge/last_update-2026-12-31-orange" alt="last_update" />
+  <img src="https://img.shields.io/badge/last_update-2027-01-01-orange" alt="last_update" />
   <img src="https://img.shields.io/badge/license-academic--only-lightgrey" alt="license" />
 </p>
 
 ---
 
-**快速导航** · [🏆 高影响力](#-高影响力论文-top-5) · [🔥 近期热门](#-近期热门-2024-2026) · [📄 核心论文](#-最新核心论文) · [📎 高相关](#-高相关论文) · [🏷️ 主题](TOPICS.md) · [📈 趋势](TRENDS.md) · [🖥️ 看板](dashboard.html) · [📋 完整列表](ALL_PAPERS_zh.md)
+**快速导航** · [🏆 高影响力](#-高影响力论文-top-5) · [🔥 近期热门](#-近期热门-2025-2027) · [📄 核心论文](#-最新核心论文) · [📎 高相关](#-高相关论文) · [🏷️ 主题](TOPICS.md) · [📈 趋势](TRENDS.md) · [🖥️ 看板](dashboard.html) · [📋 完整列表](ALL_PAPERS_zh.md)
 
 ---
 
@@ -23,15 +23,15 @@
 
 | 指标 | 数量 |
 |------|------|
-| 📚 论文总数 | **2106** |
-| 🔥 核心论文 | **1033** |
-| 📎 高相关论文 | **1073** |
-| 🆕 本月新增 | **343** |
-| 📡 arXiv | 1776 |
+| 📚 论文总数 | **2120** |
+| 🔥 核心论文 | **1040** |
+| 📎 高相关论文 | **1080** |
+| 🆕 本月新增 | **0** |
+| 📡 arXiv | 1790 |
 | 🔬 Semantic Scholar | 325 |
 | 🔗 CrossRef 增强 | 29 |
 | ✍️ 手工整理 | 5 |
-| ⏰ 最后更新 | 2026-12-31 07:52:14 |
+| ⏰ 最后更新 | 2027-01-01 08:02:03 |
 
 ## 🏆 高影响力论文 Top 5
 
@@ -47,15 +47,15 @@
 
 ---
 
-## 🔥 近期热门 (2024-2026)
+## 🔥 近期热门 (2025-2027)
 
 | 年份 | 标题 | 摘要 | 引用数 | 分数 |
 |------|------|------|--------|------|
-| 2024 | [VideoMamba: State Space Model for Efficient Video Understand](https://arxiv.org/abs/2403.06977) | 本文聚焦视频时空表征学习，采用三维卷积网络，主要用于研究模型表示、推理能力及应用效果。 | 598 | 4.7 |
-| 2024 | [LongVU: Spatiotemporal Adaptive Compression for Long Video-L](https://arxiv.org/abs/2410.17434) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | 354 | 4.7 |
-| 2024 | [Benchmarking Micro-Action Recognition: Dataset, Methods, and](https://arxiv.org/abs/2403.05234) | 本文聚焦视频动作识别，采用深度时空特征建模，主要用于构建或评估基准并比较不同方法。 | 138 | 4.0 |
-| 2024 | [Isolated Video-Based Sign Language Recognition Using a Hybri](https://www.semanticscholar.org/paper/fef413d4970c737ebf559fcf39e766910716795b) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于完成识别或分类任务并评估模型表现。 | 71 | 4.7 |
 | 2025 | [Video deepfake detection using a hybrid CNN-LSTM-Transformer](https://www.semanticscholar.org/paper/e17c9359b8cbf6f327523694fcf4019a65134a09) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于完成识别或分类任务并评估模型表现。 | 61 | 5.0 |
+| 2025 | [StreamForest: Efficient Online Video Understanding with Pers](https://arxiv.org/abs/2509.24871) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | 57 | 4.7 |
+| 2025 | [STORM: Token-Efficient Long Video Understanding for Multimod](https://arxiv.org/abs/2503.04130) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | 49 | 4.7 |
+| 2025 | [Video-CoT: A Comprehensive Dataset for Spatiotemporal Unders](http://arxiv.org/abs/2506.08817v3) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于构建或评估基准并比较不同方法。 | 30 | 5.2 |
+| 2025 | [A Novel Human Action Recognition Model by Grad-CAM Visualiza](https://www.semanticscholar.org/paper/2fcc66044c82994332b86a1b8ee153b7056fc56e) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | 19 | 4.4 |
 
 ---
 
@@ -75,6 +75,7 @@
 | 2026 | [Beyond the Timeline: Augmenting Long-Video Memory with Groun](http://arxiv.org/abs/2609.38155v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Hui Ren, Lei Fan+ | 5.7 |
 | 2026 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 2026 | [Reading Behavior from Frozen Video Tokens via Structured Slo](http://arxiv.org/abs/2612.46810v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于完成识别或分类任务并评估模型表现。 | Yiwen Zhu, Shuo Liu+ | 5.7 |
+| 2026 | [LaFree World Model: Label-Free Pretraining for Action-Condit](http://arxiv.org/abs/2612.51122v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ciem Cornelissen, Sam Leroux+ | 5.7 |
 | 2026 | [Searching Videos as Trees: Self-Correcting Agents for Ground](http://arxiv.org/abs/2607.16189v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Ce Zhang, Ziyang Wang+ | 5.5 |
 | 2026 | [GROVE: Growing and Reasoning over Temporally Stratified Memo](http://arxiv.org/abs/2608.02392v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于研究模型表示、推理能力及应用效果。 | Sitong Gong, Caixin Kang+ | 5.5 |
 | 2026 | [Video-DeepResearch: Towards the Next-Generation Multimodal D](http://arxiv.org/abs/2608.03979v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Zhen Fang, Yu Zeng+ | 5.5 |
@@ -82,7 +83,6 @@
 | 2026 | [Towards Expert-level Medical AI for Real-time Video Consulta](http://arxiv.org/abs/2608.09861v1) | 本文聚焦视频理解与时序建模，采用深度学习与时空特征分析，主要用于分析模型依据及关键空间或时间区域。 | Mahvish Nagda, Jihyeon Lee+ | 5.5 |
 | 2026 | [X-LMC: Cross-View Spatiotemporal Collateral Circulation Scor](http://arxiv.org/abs/2608.18986v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Maedeh Hafezi Moghadas, Hakim Baazaoui+ | 5.5 |
 | 2026 | [LeVJEPA: Efficient & Scalable Video Pretraining without the ](http://arxiv.org/abs/2608.27395v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于研究模型表示、推理能力及应用效果。 | Lukas Kuhn, Lucas Maes+ | 5.5 |
-| 2026 | [Video-Based Palm-Vein Authentication under Challenging Condi](http://arxiv.org/abs/2609.02776v1) | 本文聚焦视频模型可解释性，采用梯度归因、显著性或概念分析，主要用于分析模型依据及关键空间或时间区域。 | Xiaofeng Yan, Kechen Liu+ | 5.5 |
 
 ## 📎 高相关论文
 
@@ -102,7 +102,7 @@
 ---
 
 <details>
-<summary>📅 2026 年 (1607 篇)</summary>
+<summary>📅 2026 年 (1621 篇)</summary>
 
 | 标签 | 标题 | 摘要 | 作者 | 分数 |
 |------|------|------|------|------|
@@ -119,7 +119,7 @@
 | 🔥 | [WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1) | 本文聚焦多模态视频理解，采用视觉语言联合建模，主要用于研究模型表示、推理能力及应用效果。 | Elie Aljalbout, Moritz Reuss+ | 5.7 |
 | 🔥 | [Reading Behavior from Frozen Video Tokens via Stru](http://arxiv.org/abs/2612.46810v1) | 本文聚焦视频理解与时序推理，采用时空注意力或 Transformer，主要用于完成识别或分类任务并评估模型表现。 | Yiwen Zhu, Shuo Liu+ | 5.7 |
 
-*仅展示前 12 篇，完整 1607 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
+*仅展示前 12 篇，完整 1621 篇请查看 [ALL_PAPERS_zh.md](ALL_PAPERS_zh.md)。*
 
 </details>
 
